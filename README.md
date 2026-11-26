@@ -2,20 +2,18 @@
 
 [Русская версия](README.ru.md)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24556495.svg)](https://doi.org/10.5281/zenodo.24556495)
-[![Release](https://img.shields.io/github/v/release/Minitaeva/Optimal-Control-Problems)](https://github.com/Minitaeva/Optimal-Control-Problems/releases/latest)
-[![MIT License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![DOI 10.5281/zenodo.24556495](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24556495-007ec6?style=flat-square)](https://doi.org/10.5281/zenodo.24556495)
+[![Latest release](https://img.shields.io/github/v/release/Minitaeva/Optimal-Control-Problems?style=flat-square&color=6f42c1)](https://github.com/Minitaeva/Optimal-Control-Problems/releases/latest)
+[![MIT License](https://img.shields.io/github/license/Minitaeva/Optimal-Control-Problems?style=flat-square&color=22863a)](LICENSE)
 
-This directory collects all source code for Chapters 2–10. The book prints listings excerpted from these files; every listing cites its file by relative path.
+This repository contains the source code for Chapters 2–10. The book includes listings from these files and gives the relative source path in each listing caption.
 
-**Bilingual code policy.** Every example is maintained in two structurally identical versions: English comments and string literals live here in `Repository/`; the Russian-comment mirror lives in `Репозиторий/` (same relative paths). The code itself must be structurally identical — only comments and user-visible string literals may differ between the two languages. The book's printed listings are excerpts of the English version.
+**Bilingual code policy.** Every example is maintained in two structurally identical versions. English comments and user-visible string literals live here. The [Russian-language mirror](https://github.com/Minitaeva/Optimal-Control-Problems-RU) contains the same code with Russian comments and localized text, along with Russian-language section READMEs. Both repositories use the same relative paths. The book's listings are excerpts of the English source files.
 
 ## Layout
 
 ```
-Repository/
-  common/                  # shared numerical building blocks (reused across chapters)
-    csharp/ python/ julia/ engee/
+./
   ch02_indirect/           # chapter → section → platform
     sec2_1_brachistochrone/{csharp,python,julia,engee}/
     sec2_2_zermelo/{csharp,python,julia}/
@@ -31,7 +29,7 @@ Repository/
   ch10_clc/                # sec10_1_identification, sec10_2_optimal_control, sec10_3_engee_verification, sec10_4_cstr (all 4 incl. csharp)
 ```
 
-An `engee/` folder in a section holds either `.ngscript` scripts or a block-diagram description (scheme screenshot + setup script); Engee projects are referenced by their Community-catalog link plus a local restore script.
+A section's `engee/` folder may contain `.ngscript` scripts, `.engee` model files, or block-model documentation with a diagram screenshot and a setup script. Examples from Engee Community include a link to the catalog entry and a local restore script where applicable.
 
 ## Conventions
 
@@ -40,8 +38,8 @@ An `engee/` folder in a section holds either `.ngscript` scripts or a block-diag
 3. **Determinism.** All random seeds are fixed constants in code; parallel reductions use explicit aggregation order.
 4. **Parallelism.** Each section ships three mandatory artifacts: sequential version, parallel version, and a speedup measurement (thread counts 1/2/4/8) saved to `results/speedup_*.csv`. Tooling: C# `Parallel.For`/`Task`; Python `multiprocessing` (numpy threading where appropriate); Julia `Threads.@threads`/`ThreadsX`; Engee — multithreaded Julia, GPU for neural networks.
 5. **Listings.** A printed listing is a slice of a repository file, never a retype: the file's header comment carries the section reference (`ch9 sec 9.1`-style), the book caption names the file, and Appendix D of the book maps every listing number to its file. Where a section's Julia file is itself printed, the Engee notebook's heading cell quotes the book listing number (`# Listing 9.2 — ...`; `# Листинг 9.2 — ...` in the Russian mirror).
-6. **Dependencies.** C# — no external NuGet packages (own numerics classes in `common/csharp`); Python — NumPy/SciPy/matplotlib (+PyTorch in ch. 8, 10); Julia — packages per Appendix A; Engee — Community scripts / own scripts.
-7. **Bilingual mirror.** `Репозиторий/` replicates this tree with Russian comments and localized string literals only; structural divergence between the mirrors is a defect. Sync both when editing either.
+6. **Dependencies.** The C# examples use their own numerical routines without external NuGet packages. Python uses NumPy, SciPy, and Matplotlib, with PyTorch in Chapters 8 and 10. Julia packages are listed in Appendix A. The Engee examples use local and Community scripts.
+7. **Bilingual mirror.** Keep the structure and behavior of the English and Russian implementations in sync when either version changes.
 
 ## Chapter ↔ section ↔ folder map
 

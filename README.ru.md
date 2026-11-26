@@ -2,18 +2,18 @@
 
 [English version](README.md)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24556495.svg)](https://doi.org/10.5281/zenodo.24556495)
-[![Последний релиз](https://img.shields.io/github/v/release/Minitaeva/Optimal-Control-Problems)](https://github.com/Minitaeva/Optimal-Control-Problems/releases/latest)
-[![Лицензия MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![DOI 10.5281/zenodo.24556495](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24556495-007ec6?style=flat-square)](https://doi.org/10.5281/zenodo.24556495)
+[![Последний релиз](https://img.shields.io/github/v/release/Minitaeva/Optimal-Control-Problems?style=flat-square&color=6f42c1)](https://github.com/Minitaeva/Optimal-Control-Problems/releases/latest)
+[![Лицензия MIT](https://img.shields.io/github/license/Minitaeva/Optimal-Control-Problems?style=flat-square&color=22863a)](LICENSE)
 
-Здесь собирается весь исходный код глав 2–10. В тексте книги печатаются листинги, выдержанные из этих файлов; каждый листинг ссылается на свой файл относительным путём.
+Здесь собран весь исходный код глав 2–10. В тексте книги даны листинги из этих файлов. В подписи к каждому листингу указан относительный путь к исходному файлу.
+
+Код с русскими комментариями и русскоязычные README разделов находятся в отдельном [русском репозитории](https://github.com/Minitaeva/Optimal-Control-Problems-RU). Относительные пути совпадают в обоих репозиториях.
 
 ## Структура
 
 ```
-Repository/
-  common/                  # общие численные компоненты (переиспользуются главами)
-    csharp/ python/ julia/ engee/
+./
   ch02_indirect/           # глава → раздел → платформа
     sec2_1_brachistochrone/{csharp,python,julia,engee}/
     sec2_2_zermelo/{csharp,python,julia}/
@@ -29,7 +29,7 @@ Repository/
   ch10_clc/                # sec10_1_identification, sec10_2_optimal_control, sec10_3_engee_verification, sec10_4_cstr (все 4, включая C#)
 ```
 
-Папка `engee/` в разделе — это либо `.ngscript`-скрипты, либо описание блочной модели (скриншот схемы + скрипт настройки); проекты Engee хранятся ссылкой на Community-каталог и локальным скриптом восстановления.
+Папка `engee/` может содержать скрипты `.ngscript`, файлы моделей `.engee` или описания блочных моделей со снимком схемы и скриптом настройки. Для примеров из Engee Community приводится ссылка на проект в каталоге и, где применимо, локальный скрипт восстановления.
 
 ## Конвенции
 
@@ -38,7 +38,8 @@ Repository/
 3. **Детерминизм.** Все seed фиксированы константами в коде; параллельные редукции — с явным порядком агрегации.
 4. **Параллелизм.** В каждом разделе обязательны: последовательная версия, параллельная версия и замер speedup (число потоков 1/2/4/8) с сохранением результата в `results/speedup_*.csv`. Инструменты: C# — `Parallel.For`/`Task`; Python — `multiprocessing` (numpy-потоки — где уместно); Julia — `Threads.@threads`/`ThreadsX`; Engee — многопоточный Julia, GPU для нейросетей.
 5. **Листинги.** Книжный листинг = срез файла репозитория, не перепечатка: заголовок файла несёт ссылку на раздел (в формате «гл. 9 сек. 9.1»), подпись листинга в книге называет файл, а приложение D книги сопоставляет номер каждого листинга его файлу. Если Julia-файл раздела сам печатается в книге, заголовочная ячейка Engee-ноутбука цитирует номер книжного листинга (`# Листинг 9.2 — …`; в английском дереве — `# Listing 9.2 — …`).
-6. **Зависимости.** C# — без внешних NuGet-пакетов (собственные классы в `common/csharp`); Python — NumPy/SciPy/matplotlib (+PyTorch в гл. 8, 10); Julia — стандартные пакеты из Appendix A; Engee — скрипты Community/собственные.
+6. **Зависимости.** Примеры на C# используют собственные численные процедуры без внешних пакетов NuGet. В Python используются NumPy, SciPy и Matplotlib, а в главах 8 и 10 также PyTorch. Пакеты Julia перечислены в приложении A. Примеры Engee используют локальные скрипты и скрипты из Community.
+7. **Двуязычное зеркало.** При изменении кода сохраняйте одинаковую структуру и поведение английской и русской версий.
 
 ## Карта «глава ↔ раздел ↔ папка»
 
