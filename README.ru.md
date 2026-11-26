@@ -2,6 +2,9 @@
 
 [English version](README.md)
 
+[![Последний релиз](https://img.shields.io/github/v/release/Minitaeva/Optimal-Control-Problems)](https://github.com/Minitaeva/Optimal-Control-Problems/releases/latest)
+[![Лицензия MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Здесь собирается весь исходный код глав 2–10. В тексте книги печатаются листинги, выдержанные из этих файлов; каждый листинг ссылается на свой файл относительным путём.
 
 ## Структура

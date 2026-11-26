@@ -2,6 +2,9 @@
 
 [Русская версия](README.ru.md)
 
+[![Release](https://img.shields.io/github/v/release/Minitaeva/Optimal-Control-Problems)](https://github.com/Minitaeva/Optimal-Control-Problems/releases/latest)
+[![MIT License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 This directory collects all source code for Chapters 2–10. The book prints listings excerpted from these files; every listing cites its file by relative path.
 
 **Bilingual code policy.** Every example is maintained in two structurally identical versions: English comments and string literals live here in `Repository/`; the Russian-comment mirror lives in `Репозиторий/` (same relative paths). The code itself must be structurally identical — only comments and user-visible string literals may differ between the two languages. The book's printed listings are excerpts of the English version.
