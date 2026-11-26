@@ -1,0 +1,13 @@
+{
+  "scenario": "2_python", "N": 3, "Ts": 0.1, "Q": [500, 1], "R": 0.05,
+  "solver": "scipy SLSQP ftol 1e-09 maxiter 100",
+  "iters_mean": 8.19, "iters_max": 16,
+  "iters_warm_first10": [5, 4, 4, 4, 4, 4, 5, 10, 12, 13],
+  "J_closed_loop": 8.070833097841,
+  "T_peak": 1.350000000000,
+  "active_T_steps": 1,
+  "active_u_steps": 12,
+  "stability_margin": 1.550e-06, "stable": true,
+  "solve_median_s": 2.116348e-01, "solve_max_s": 2.822875e+00,
+  "z_sum": 190.426217314107
+}

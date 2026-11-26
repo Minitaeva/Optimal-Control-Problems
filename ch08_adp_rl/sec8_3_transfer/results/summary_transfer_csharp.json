@@ -1,0 +1,20 @@
+{
+  "n_data": 17774,
+  "surrogate_mae": 0.004124709681,
+  "surrogate_max_err": 0.031701951004,
+  "clone_agreement_uniform": 0.801675675676,
+  "dagger_agreement": [0.801675675676, 0.731428571429, 0.750204081633, 0.744489795918],
+  "clone_reached": false,
+  "clone_steps": 9,
+  "mb_reached": true,
+  "mb_steps": 34,
+  "mb_success_random32": 30,
+  "teacher_reached": true,
+  "teacher_steps": 32,
+  "drift_10_30_60": [0.048708095604, 0.180685535383, 1.807832975528],
+  "z_sum_mb_path": 615.458867103175,
+  "workers": 1,
+  "elapsed_seconds": 1100.504,
+  "platform": "csharp",
+  "environment": {"dotnet": "9.0.8", "platform": "Windows-10-10.0.19045-SP0"}
+}

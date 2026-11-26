@@ -1,0 +1,99 @@
+{
+ "cells": [
+  {
+   "id": "81c5bf4a",
+   "cell_type": "markdown",
+   "source": [
+    "# Real-time loop architecture (Section 6.4, Julia/Engee)"
+   ],
+   "attachments": {},
+   "metadata": {
+    "name": "Real-time loop architecture (Section 6.4, Julia/Engee)",
+    "engee": {
+     "isDisplay": true,
+     "isParagraph": true,
+     "isClosedParagraph": false,
+     "amountHideCellsInside": 0,
+     "codeOutputView": "col",
+     "codeOutputHidden": false
+    }
+   }
+  },
+  {
+   "id": "205ab022",
+   "cell_type": "code",
+   "source": [
+    "# sec6_4 (SPEC ch6 4): the real-time BUDGET experiment without the threading\n",
+    "# demo -- the cart-pole MPC baseline loop (sec6_2) run cycle-by-cycle with the\n",
+    "# measured per-cycle wall time (solve + plant step) compared against the\n",
+    "# control period Ts. The threading architecture itself is the C# demo.\n",
+    "using Printf\n",
+    "\n",
+    "include(joinpath(dirname(@__DIR__), \"..\", \"sec6_2_cartpole\", \"julia\", \"cartpole_mpc.jl\"))\n",
+    "\n",
+    "function main()\n",
+    "    outdir = joinpath(dirname(@__DIR__), \"results\"); mkpath(outdir)\n",
+    "    N, ts = 20, 0.01\n",
+    "    T_END = 5.0\n",
+    "    nstep = Int(round(T_END / ts))\n",
+    "    A, B = linear_ab()\n",
+    "    Ad, Bd, Qd, Rd = discretize(A, B, ts)\n",
+    "    P, Klqr = dare(Ad, Bd, Qd, Rd)\n",
+    "    H, T, Sfree, Qbar, Rbar = build_condensed(Ad, Bd, Qd, Rd, P, N)\n",
+    "    C = vcat(Matrix{Float64}(I, N, N), -Matrix{Float64}(I, N, N))\n",
+    "    d = fill(USAT, 2 * N)\n",
+    "    x = [0.0, 0.0, 0.2, 0.0]\n",
+    "    cyc = zeros(nstep)\n",
+    "    overruns = 0\n",
+    "    for k in 1:nstep\n",
+    "        t0 = time_ns()\n",
+    "        gvec = T' * Qbar * (Sfree * x)\n",
+    "        u, nact, ok = gi_qp(H, gvec, C, d)\n",
+    "        u1 = clamp(u[1], -USAT, USAT)\n",
+    "        x = rk4(x, u1, ts)\n",
+    "        cyc[k] = (time_ns() - t0) / 1e9\n",
+    "        overruns += cyc[k] > ts ? 1 : 0\n",
+    "    end\n",
+    "    tail = sort(cyc[2:end])\n",
+    "    n = length(tail)\n",
+    "    med = n % 2 == 1 ? tail[(n + 1) ÷ 2] : 0.5 * (tail[n ÷ 2] + tail[n ÷ 2 + 1])\n",
+    "    open(joinpath(outdir, \"budget_overrun_julia.csv\"), \"w\") do f\n",
+    "        println(f, \"step,cycle_time_s,overrun\")\n",
+    "        for k in 1:nstep\n",
+    "            @printf(f, \"%d,%.9e,%s\\n\", k, cyc[k], cyc[k] > ts ? \"yes\" : \"no\")\n",
+    "        end\n",
+    "    end\n",
+    "    open(joinpath(outdir, \"rt_budget_julia.json\"), \"w\") do f\n",
+    "        println(f, \"{\")\n",
+    "        @printf(f, \"  \\\"cycles\\\": %d, \\\"Ts\\\": %g,\\n\", nstep, ts)\n",
+    "        @printf(f, \"  \\\"median_cycle_s\\\": %.6e, \\\"p95_cycle_s\\\": %.6e, \\\"max_cycle_s\\\": %.6e,\\n\",\n",
+    "                med, tail[max(1, Int(ceil(0.95n)))], tail[end])\n",
+    "        @printf(f, \"  \\\"overruns\\\": %d, \\\"overrun_rate\\\": %.4f\\n\", overruns, overruns / nstep)\n",
+    "        println(f, \"}\")\n",
+    "    end\n",
+    "    @printf(\"rt budget: median %.3e p95 %.3e max %.3e overruns %d/%d\\n\",\n",
+    "            med, tail[max(1, Int(ceil(0.95n)))], tail[end], overruns, nstep)\n",
+    "end\n",
+    "main()\n"
+   ],
+   "execution_count": 0,
+   "outputs": [],
+   "metadata": {}
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "IJulia 1.9.3",
+   "language": "julia",
+   "name": "ijulia-1.9"
+  },
+  "language_info": {
+   "file_extension": ".jl",
+   "name": "julia",
+   "version": "1.9.3"
+  },
+  "engee": {}
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}

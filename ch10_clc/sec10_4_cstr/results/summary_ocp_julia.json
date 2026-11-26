@@ -1,0 +1,13 @@
+{
+  "J_model_hybrid": 0.033123660215,
+  "J_model_nominal": 0.029624135485,
+  "J_truth_hybrid": 0.034480743850,
+  "J_truth_nominal": 0.054402480641,
+  "term_err_hybrid": [-0.034052884732, 0.006123051523],
+  "term_err_nominal": [-0.052984723612, 0.026492379970],
+  "status_hybrid": "ALMOST_LOCALLY_SOLVED",
+  "status_nominal": "ALMOST_LOCALLY_SOLVED",
+  "zsum_us": 0.042644257390,
+  "elapsed_seconds": 182.657,
+  "platform": "julia"
+}

@@ -1,0 +1,451 @@
+tiny QP: J=2.000000000000 x=(1.000000001024,0.999999998976) lam=-1.999999993856 nu=1.228800004194e-08 iters=47 z_sum=2.000000000000
+tiny QP check |x-(1,1)|=1.02e-09 (analytic x=(1,1), lam=-2, nu=0) -> PASS
+  it=  1 mu=1.00e-01 pinf=7.31e+00 dinf=4.00e+00 comp=2.00e+01
+  it=  2 mu=1.00e-01 pinf=7.19e+00 dinf=3.99e+00 comp=1.97e+01
+  it=  3 mu=1.00e-01 pinf=7.11e+00 dinf=4.08e+00 comp=1.95e+01
+  it=  4 mu=1.00e-01 pinf=6.98e+00 dinf=7.36e+00 comp=1.91e+01
+  it=  5 mu=1.00e-01 pinf=6.78e+00 dinf=1.79e+01 comp=1.86e+01
+  it=  6 mu=1.00e-01 pinf=1.59e+01 dinf=2.28e+02 comp=3.29e+01
+  it=  7 mu=1.00e-01 pinf=1.52e+01 dinf=2.17e+02 comp=3.14e+01
+  it=  8 mu=1.00e-01 pinf=1.40e+01 dinf=2.17e+02 comp=2.89e+01
+  it=  9 mu=1.00e-01 pinf=1.17e+01 dinf=1.79e+02 comp=2.44e+01
+  it= 10 mu=1.00e-01 pinf=1.13e+01 dinf=1.79e+02 comp=2.35e+01
+  it= 11 mu=1.00e-01 pinf=1.13e+01 dinf=1.79e+02 comp=2.35e+01
+  it= 12 mu=1.00e-01 pinf=1.09e+01 dinf=1.73e+02 comp=2.29e+01
+  it= 13 mu=1.00e-01 pinf=9.63e+00 dinf=1.73e+02 comp=2.02e+01
+  it= 14 mu=1.00e-01 pinf=8.53e+00 dinf=1.54e+02 comp=1.79e+01
+  it= 15 mu=1.00e-01 pinf=7.17e+00 dinf=1.54e+02 comp=1.52e+01
+  it= 16 mu=1.00e-01 pinf=3.20e+00 dinf=8.05e+01 comp=7.68e+00
+  it= 17 mu=1.00e-01 pinf=2.40e+00 dinf=6.21e+01 comp=5.82e+00
+  it= 18 mu=1.00e-01 pinf=2.37e+00 dinf=6.21e+01 comp=5.82e+00
+  it= 19 mu=1.00e-01 pinf=2.21e+00 dinf=5.79e+01 comp=5.42e+00
+  it= 20 mu=1.00e-01 pinf=2.21e+00 dinf=5.79e+01 comp=5.42e+00
+  it= 21 mu=1.00e-01 pinf=2.04e+00 dinf=5.35e+01 comp=5.01e+00
+  it= 22 mu=1.00e-01 pinf=2.03e+00 dinf=5.35e+01 comp=5.01e+00
+  it= 23 mu=1.00e-01 pinf=1.84e+00 dinf=4.83e+01 comp=4.54e+00
+  it= 24 mu=1.00e-01 pinf=1.83e+00 dinf=4.83e+01 comp=4.54e+00
+  it= 25 mu=1.00e-01 pinf=1.70e+00 dinf=4.49e+01 comp=4.22e+00
+  it= 26 mu=1.00e-01 pinf=1.70e+00 dinf=4.49e+01 comp=4.22e+00
+  it= 27 mu=1.00e-01 pinf=1.46e+00 dinf=3.85e+01 comp=3.63e+00
+  it= 28 mu=1.00e-01 pinf=1.44e+00 dinf=3.85e+01 comp=3.63e+00
+  it= 29 mu=1.00e-01 pinf=1.35e+00 dinf=3.61e+01 comp=3.41e+00
+  it= 30 mu=1.00e-01 pinf=1.33e+00 dinf=3.61e+01 comp=3.41e+00
+  it= 31 mu=1.00e-01 pinf=1.27e+00 dinf=3.43e+01 comp=3.24e+00
+  it= 32 mu=1.00e-01 pinf=1.24e+00 dinf=3.43e+01 comp=3.24e+00
+  it= 33 mu=1.00e-01 pinf=1.19e+00 dinf=3.28e+01 comp=3.09e+00
+  it= 34 mu=1.00e-01 pinf=1.15e+00 dinf=3.28e+01 comp=3.09e+00
+  it= 35 mu=1.00e-01 pinf=1.09e+00 dinf=3.13e+01 comp=2.95e+00
+  it= 36 mu=1.00e-01 pinf=1.04e+00 dinf=3.13e+01 comp=2.95e+00
+  it= 37 mu=1.00e-01 pinf=9.31e-01 dinf=2.79e+01 comp=2.65e+00
+  it= 38 mu=1.00e-01 pinf=5.35e-01 dinf=2.79e+01 comp=2.65e+00
+  it= 39 mu=1.00e-01 pinf=5.14e-01 dinf=2.68e+01 comp=2.54e+00
+  it= 40 mu=1.00e-01 pinf=4.02e-01 dinf=2.68e+01 comp=2.54e+00
+  it= 41 mu=1.00e-01 pinf=3.02e-01 dinf=2.01e+01 comp=6.96e+00
+  it= 42 mu=1.00e-01 pinf=2.53e-01 dinf=1.69e+01 comp=5.69e+00
+  it= 43 mu=1.00e-01 pinf=1.89e-13 dinf=1.69e+01 comp=5.23e+00
+  it= 44 mu=1.00e-01 pinf=6.26e-02 dinf=6.06e+00 comp=6.70e-01
+  it= 45 mu=1.00e-01 pinf=8.67e-13 dinf=6.06e+00 comp=6.70e-01
+  it= 46 mu=1.00e-01 pinf=4.74e-02 dinf=2.72e+00 comp=2.41e-01
+  it= 47 mu=1.00e-01 pinf=2.17e-12 dinf=2.66e+00 comp=2.41e-01
+  it= 48 mu=1.00e-01 pinf=5.59e-02 dinf=1.62e+00 comp=4.12e-02
+  it= 49 mu=1.00e-01 pinf=6.22e-12 dinf=1.80e+00 comp=4.12e-02
+  it= 50 mu=1.00e-01 pinf=1.63e-02 dinf=7.97e-01 comp=1.37e-02
+  it= 51 mu=1.00e-01 pinf=1.61e-02 dinf=8.10e-01 comp=1.35e-02
+  it= 52 mu=1.00e-01 pinf=1.71e-02 dinf=1.15e+00 comp=1.05e-02
+  it= 53 mu=1.00e-01 pinf=1.60e-02 dinf=8.63e-01 comp=7.99e-03
+  it= 54 mu=1.00e-01 pinf=1.39e-02 dinf=9.30e-01 comp=6.07e-03
+  it= 55 mu=1.00e-01 pinf=1.15e-02 dinf=7.83e-01 comp=4.59e-03
+  it= 56 mu=1.00e-01 pinf=9.27e-03 dinf=7.61e-01 comp=3.46e-03
+  it= 57 mu=1.00e-01 pinf=7.34e-03 dinf=6.99e-01 comp=2.61e-03
+  it= 58 mu=1.00e-01 pinf=5.73e-03 dinf=6.43e-01 comp=1.96e-03
+  it= 59 mu=1.00e-01 pinf=4.44e-03 dinf=6.13e-01 comp=1.47e-03
+  it= 60 mu=1.00e-01 pinf=3.44e-03 dinf=5.63e-01 comp=1.11e-03
+  it= 61 mu=1.00e-01 pinf=2.71e-03 dinf=5.25e-01 comp=8.33e-04
+  it= 62 mu=1.00e-01 pinf=2.13e-03 dinf=5.20e-01 comp=6.25e-04
+  it= 63 mu=1.00e-01 pinf=1.67e-03 dinf=4.49e-01 comp=4.70e-04
+  it= 64 mu=1.00e-01 pinf=1.47e-03 dinf=4.00e-01 comp=4.11e-04
+  it= 65 mu=1.00e-01 pinf=1.38e-03 dinf=4.06e-01 comp=3.85e-04
+  it= 66 mu=1.00e-01 pinf=1.30e-03 dinf=3.84e-01 comp=3.61e-04
+  it= 67 mu=1.00e-01 pinf=1.23e-03 dinf=3.97e-01 comp=3.39e-04
+  it= 68 mu=1.00e-01 pinf=1.19e-03 dinf=3.83e-01 comp=3.28e-04
+  it= 69 mu=1.00e-01 pinf=1.17e-03 dinf=3.89e-01 comp=3.23e-04
+  it= 70 mu=1.00e-01 pinf=1.16e-03 dinf=3.85e-01 comp=3.21e-04
+  it= 71 mu=1.00e-01 pinf=1.15e-03 dinf=3.89e-01 comp=3.18e-04
+  it= 72 mu=1.00e-01 pinf=1.14e-03 dinf=3.84e-01 comp=3.16e-04
+  it= 73 mu=1.00e-01 pinf=1.14e-03 dinf=3.89e-01 comp=3.13e-04
+  it= 74 mu=1.00e-01 pinf=1.13e-03 dinf=3.86e-01 comp=3.12e-04
+  it= 75 mu=1.00e-01 pinf=1.13e-03 dinf=3.87e-01 comp=3.12e-04
+  it= 76 mu=1.00e-01 pinf=2.33e-11 dinf=3.86e-01 comp=3.11e-04
+  it= 77 mu=1.00e-01 pinf=8.40e-04 dinf=5.98e-01 comp=3.69e-05
+  it= 78 mu=1.00e-01 pinf=8.19e-04 dinf=5.96e-01 comp=3.60e-05
+  it= 79 mu=1.00e-01 pinf=1.49e-11 dinf=5.87e-01 comp=3.88e-05
+  it= 80 mu=1.00e-01 pinf=6.33e-04 dinf=1.83e-01 comp=1.81e-05
+  it= 81 mu=1.00e-01 pinf=3.51e-12 dinf=1.81e-01 comp=1.84e-05
+  it= 82 mu=1.00e-01 pinf=4.18e-04 dinf=1.95e-01 comp=1.19e-05
+  it= 83 mu=1.00e-01 pinf=2.81e-12 dinf=1.94e-01 comp=1.18e-05
+  it= 84 mu=1.00e-01 pinf=2.89e-04 dinf=1.74e-01 comp=8.28e-06
+  it= 85 mu=1.00e-01 pinf=2.16e-12 dinf=1.73e-01 comp=8.00e-06
+  it= 86 mu=1.00e-01 pinf=2.02e-04 dinf=1.56e-01 comp=5.82e-06
+  it= 87 mu=1.00e-01 pinf=1.66e-12 dinf=1.55e-01 comp=5.51e-06
+  it= 88 mu=1.00e-01 pinf=1.43e-04 dinf=1.40e-01 comp=4.14e-06
+  it= 89 mu=1.00e-01 pinf=1.27e-12 dinf=1.39e-01 comp=3.85e-06
+  it= 90 mu=1.00e-01 pinf=1.02e-04 dinf=1.25e-01 comp=2.99e-06
+  it= 91 mu=1.00e-01 pinf=9.70e-13 dinf=1.24e-01 comp=2.73e-06
+  it= 92 mu=1.00e-01 pinf=7.41e-05 dinf=1.11e-01 comp=2.18e-06
+  it= 93 mu=1.00e-01 pinf=7.38e-13 dinf=1.11e-01 comp=1.95e-06
+  it= 94 mu=1.00e-01 pinf=5.41e-05 dinf=9.89e-02 comp=1.62e-06
+  it= 95 mu=1.00e-01 pinf=5.61e-13 dinf=9.84e-02 comp=1.42e-06
+  it= 96 mu=1.00e-01 pinf=3.99e-05 dinf=8.79e-02 comp=1.25e-06
+  it= 97 mu=1.00e-01 pinf=4.27e-13 dinf=8.74e-02 comp=1.07e-06
+  it= 98 mu=1.00e-01 pinf=2.96e-05 dinf=7.79e-02 comp=9.68e-07
+  it= 99 mu=1.00e-01 pinf=3.26e-13 dinf=7.76e-02 comp=8.29e-07
+  it=100 mu=1.00e-01 pinf=2.21e-05 dinf=6.91e-02 comp=7.50e-07
+  it=101 mu=1.00e-01 pinf=2.49e-13 dinf=6.88e-02 comp=6.40e-07
+  it=102 mu=1.00e-01 pinf=1.66e-05 dinf=6.12e-02 comp=5.81e-07
+  it=103 mu=1.00e-01 pinf=1.90e-13 dinf=6.10e-02 comp=4.95e-07
+  it=104 mu=1.00e-01 pinf=1.25e-05 dinf=5.42e-02 comp=4.50e-07
+  it=105 mu=1.00e-01 pinf=1.46e-13 dinf=5.40e-02 comp=3.83e-07
+  it=106 mu=1.00e-01 pinf=9.58e-06 dinf=4.79e-02 comp=3.49e-07
+  it=107 mu=1.00e-01 pinf=1.12e-13 dinf=4.78e-02 comp=2.96e-07
+  it=108 mu=1.00e-01 pinf=7.48e-06 dinf=4.24e-02 comp=2.71e-07
+  it=109 mu=1.00e-01 pinf=8.64e-14 dinf=4.23e-02 comp=2.30e-07
+  it=110 mu=1.00e-01 pinf=5.84e-06 dinf=3.75e-02 comp=2.10e-07
+  it=111 mu=1.00e-01 pinf=8.84e-11 dinf=3.74e-02 comp=1.78e-07
+  it=112 mu=1.00e-01 pinf=4.56e-06 dinf=3.32e-02 comp=1.64e-07
+  it=113 mu=1.00e-01 pinf=6.84e-11 dinf=3.31e-02 comp=1.38e-07
+  it=114 mu=1.00e-01 pinf=3.57e-06 dinf=2.93e-02 comp=1.27e-07
+  it=115 mu=1.00e-01 pinf=5.31e-11 dinf=2.93e-02 comp=1.07e-07
+  it=116 mu=1.00e-01 pinf=2.79e-06 dinf=2.59e-02 comp=9.90e-08
+  it=117 mu=1.00e-01 pinf=4.12e-11 dinf=2.59e-02 comp=8.34e-08
+  it=118 mu=1.00e-01 pinf=2.18e-06 dinf=2.29e-02 comp=7.70e-08
+  it=119 mu=1.00e-01 pinf=3.20e-11 dinf=2.29e-02 comp=6.48e-08
+  it=120 mu=1.00e-01 pinf=1.70e-06 dinf=2.03e-02 comp=6.00e-08
+  it=121 mu=1.00e-01 pinf=2.49e-11 dinf=2.03e-02 comp=5.04e-08
+  it=122 mu=1.00e-01 pinf=1.33e-06 dinf=1.79e-02 comp=4.67e-08
+  it=123 mu=1.00e-01 pinf=1.94e-11 dinf=1.79e-02 comp=3.93e-08
+  it=124 mu=1.00e-01 pinf=1.04e-06 dinf=1.59e-02 comp=3.64e-08
+  it=125 mu=1.00e-01 pinf=1.51e-11 dinf=1.58e-02 comp=3.06e-08
+  it=126 mu=1.00e-01 pinf=8.14e-07 dinf=1.40e-02 comp=2.84e-08
+  it=127 mu=1.00e-01 pinf=1.17e-11 dinf=1.40e-02 comp=2.38e-08
+  it=128 mu=1.00e-01 pinf=6.36e-07 dinf=1.24e-02 comp=2.22e-08
+  it=129 mu=1.00e-01 pinf=9.16e-12 dinf=1.24e-02 comp=1.86e-08
+  it=130 mu=1.00e-01 pinf=4.98e-07 dinf=1.10e-02 comp=1.73e-08
+  it=131 mu=1.00e-01 pinf=7.14e-12 dinf=1.10e-02 comp=1.45e-08
+  it=132 mu=1.00e-01 pinf=3.89e-07 dinf=9.69e-03 comp=1.35e-08
+  it=133 mu=1.00e-01 pinf=5.57e-12 dinf=9.68e-03 comp=1.13e-08
+  it=134 mu=1.00e-01 pinf=3.04e-07 dinf=8.57e-03 comp=1.05e-08
+  it=135 mu=1.00e-01 pinf=4.35e-12 dinf=8.56e-03 comp=8.82e-09
+  it=136 mu=1.00e-01 pinf=2.38e-07 dinf=7.57e-03 comp=8.22e-09
+  it=137 mu=1.00e-01 pinf=3.39e-12 dinf=7.57e-03 comp=6.88e-09
+  it=138 mu=1.00e-01 pinf=1.86e-07 dinf=6.70e-03 comp=6.42e-09
+  it=139 mu=1.00e-01 pinf=2.65e-12 dinf=6.69e-03 comp=5.37e-09
+  it=140 mu=1.00e-01 pinf=1.46e-07 dinf=5.92e-03 comp=5.01e-09
+  it=141 mu=1.00e-01 pinf=2.07e-12 dinf=5.92e-03 comp=4.19e-09
+  it=142 mu=1.00e-01 pinf=1.14e-07 dinf=5.23e-03 comp=3.92e-09
+  it=143 mu=1.00e-01 pinf=1.62e-12 dinf=5.23e-03 comp=3.28e-09
+  it=144 mu=1.00e-01 pinf=8.91e-08 dinf=4.63e-03 comp=3.06e-09
+  it=145 mu=1.00e-01 pinf=1.26e-12 dinf=4.63e-03 comp=2.56e-09
+  it=146 mu=1.00e-01 pinf=6.97e-08 dinf=4.09e-03 comp=2.39e-09
+  it=147 mu=1.00e-01 pinf=9.86e-13 dinf=4.09e-03 comp=2.00e-09
+  it=148 mu=1.00e-01 pinf=5.45e-08 dinf=3.62e-03 comp=1.87e-09
+  it=149 mu=1.00e-01 pinf=7.70e-13 dinf=3.62e-03 comp=1.56e-09
+  it=150 mu=1.00e-01 pinf=4.26e-08 dinf=3.20e-03 comp=1.46e-09
+  it=151 mu=1.00e-01 pinf=6.02e-13 dinf=3.20e-03 comp=1.22e-09
+  it=152 mu=1.00e-01 pinf=3.34e-08 dinf=2.83e-03 comp=1.14e-09
+  it=153 mu=1.00e-01 pinf=4.71e-13 dinf=2.83e-03 comp=9.54e-10
+  it=154 mu=1.00e-01 pinf=2.61e-08 dinf=2.50e-03 comp=8.92e-10
+  it=155 mu=1.00e-01 pinf=3.68e-13 dinf=2.50e-03 comp=7.46e-10
+  it=156 mu=1.00e-01 pinf=2.04e-08 dinf=2.21e-03 comp=6.98e-10
+  it=157 mu=1.00e-01 pinf=2.88e-13 dinf=2.21e-03 comp=5.83e-10
+  it=158 mu=1.00e-01 pinf=1.60e-08 dinf=1.96e-03 comp=5.45e-10
+  it=159 mu=1.00e-01 pinf=2.25e-13 dinf=1.96e-03 comp=4.56e-10
+  it=160 mu=1.00e-01 pinf=1.25e-08 dinf=1.73e-03 comp=4.26e-10
+  it=161 mu=1.00e-01 pinf=1.75e-13 dinf=1.73e-03 comp=3.57e-10
+  it=162 mu=1.00e-01 pinf=9.77e-09 dinf=1.53e-03 comp=3.33e-10
+  it=163 mu=1.00e-01 pinf=1.37e-13 dinf=1.53e-03 comp=2.79e-10
+  it=164 mu=1.00e-01 pinf=7.64e-09 dinf=1.35e-03 comp=2.61e-10
+  it=165 mu=1.00e-01 pinf=1.07e-13 dinf=1.35e-03 comp=2.18e-10
+  it=166 mu=1.00e-01 pinf=5.98e-09 dinf=1.20e-03 comp=2.04e-10
+  it=167 mu=1.00e-01 pinf=8.39e-14 dinf=1.20e-03 comp=1.71e-10
+  it=168 mu=1.00e-01 pinf=4.68e-09 dinf=1.06e-03 comp=1.59e-10
+  it=169 mu=1.00e-01 pinf=6.53e-14 dinf=1.06e-03 comp=1.34e-10
+  it=170 mu=1.00e-01 pinf=3.66e-09 dinf=9.36e-04 comp=1.25e-10
+  it=171 mu=2.00e-02 pinf=5.07e-14 dinf=9.36e-04 comp=8.00e-02
+  it=172 mu=2.00e-02 pinf=8.68e-09 dinf=1.51e-03 comp=1.29e-05
+  it=173 mu=2.00e-02 pinf=4.82e-09 dinf=6.86e-04 comp=1.15e-09
+  it=174 mu=2.00e-02 pinf=4.46e-14 dinf=6.86e-04 comp=1.15e-09
+  it=175 mu=2.00e-02 pinf=3.06e-09 dinf=5.45e-04 comp=9.81e-11
+  it=176 mu=2.00e-02 pinf=2.86e-14 dinf=5.45e-04 comp=9.45e-11
+  it=177 mu=2.00e-02 pinf=2.00e-09 dinf=4.39e-04 comp=4.32e-11
+  it=178 mu=2.00e-02 pinf=1.92e-14 dinf=4.39e-04 comp=4.05e-11
+  it=179 mu=2.00e-02 pinf=1.35e-09 dinf=3.58e-04 comp=1.95e-11
+  it=180 mu=2.00e-02 pinf=1.37e-14 dinf=3.58e-04 comp=1.76e-11
+  it=181 mu=2.00e-02 pinf=9.27e-10 dinf=3.02e-04 comp=9.12e-12
+  it=182 mu=2.00e-02 pinf=9.77e-15 dinf=3.02e-04 comp=7.71e-12
+  it=183 mu=2.00e-02 pinf=6.52e-10 dinf=2.73e-04 comp=4.40e-12
+  it=184 mu=2.00e-02 pinf=7.11e-15 dinf=2.73e-04 comp=3.36e-12
+  it=185 mu=2.00e-02 pinf=4.68e-10 dinf=2.46e-04 comp=2.27e-12
+  it=186 mu=2.00e-02 pinf=5.55e-15 dinf=2.46e-04 comp=1.78e-12
+  it=187 mu=2.00e-02 pinf=3.41e-10 dinf=2.21e-04 comp=1.65e-12
+  it=188 mu=2.00e-02 pinf=4.00e-15 dinf=2.21e-04 comp=1.30e-12
+  it=189 mu=2.00e-02 pinf=2.52e-10 dinf=1.98e-04 comp=1.22e-12
+  it=190 mu=4.00e-03 pinf=3.11e-15 dinf=1.98e-04 comp=1.60e-02
+  it=191 mu=4.00e-03 pinf=5.06e-10 dinf=3.15e-04 comp=5.65e-07
+  it=192 mu=4.00e-03 pinf=2.69e-10 dinf=1.62e-04 comp=1.11e-11
+  it=193 mu=4.00e-03 pinf=2.44e-15 dinf=1.62e-04 comp=1.12e-11
+  it=194 mu=4.00e-03 pinf=1.72e-10 dinf=1.29e-04 comp=9.68e-13
+  it=195 mu=4.00e-03 pinf=1.78e-15 dinf=1.29e-04 comp=9.25e-13
+  it=196 mu=4.00e-03 pinf=1.13e-10 dinf=1.04e-04 comp=4.33e-13
+  it=197 mu=4.00e-03 pinf=1.78e-15 dinf=1.04e-04 comp=4.02e-13
+  it=198 mu=4.00e-03 pinf=7.64e-11 dinf=8.52e-05 comp=1.99e-13
+  it=199 mu=4.00e-03 pinf=7.64e-11 dinf=8.52e-05 comp=1.99e-13
+  it=200 mu=4.00e-03 pinf=5.28e-11 dinf=7.09e-05 comp=9.46e-14
+  it=201 mu=4.00e-03 pinf=5.28e-11 dinf=7.09e-05 comp=9.46e-14
+  it=202 mu=4.00e-03 pinf=3.73e-11 dinf=6.43e-05 comp=4.64e-14
+  it=203 mu=4.00e-03 pinf=3.73e-11 dinf=6.43e-05 comp=4.64e-14
+  it=204 mu=4.00e-03 pinf=2.68e-11 dinf=5.81e-05 comp=2.57e-14
+  it=205 mu=4.00e-03 pinf=2.68e-11 dinf=5.81e-05 comp=2.57e-14
+  it=206 mu=4.00e-03 pinf=1.96e-11 dinf=5.24e-05 comp=1.88e-14
+  it=207 mu=4.00e-03 pinf=1.96e-11 dinf=5.24e-05 comp=1.88e-14
+  it=208 mu=4.00e-03 pinf=1.45e-11 dinf=4.70e-05 comp=1.39e-14
+  it=209 mu=4.00e-03 pinf=1.45e-11 dinf=4.70e-05 comp=1.39e-14
+  it=210 mu=4.00e-03 pinf=1.08e-11 dinf=4.22e-05 comp=1.06e-14
+  it=211 mu=4.00e-03 pinf=1.08e-11 dinf=4.22e-05 comp=1.06e-14
+  it=212 mu=4.00e-03 pinf=8.13e-12 dinf=3.77e-05 comp=8.49e-15
+  it=213 mu=8.00e-04 pinf=8.13e-12 dinf=3.77e-05 comp=3.20e-03
+  it=214 mu=8.00e-04 pinf=4.30e-11 dinf=6.13e-05 comp=2.19e-08
+  it=215 mu=8.00e-04 pinf=9.42e-12 dinf=3.04e-05 comp=8.30e-14
+  it=216 mu=8.00e-04 pinf=9.42e-12 dinf=3.04e-05 comp=8.30e-14
+  it=217 mu=8.00e-04 pinf=6.02e-12 dinf=2.42e-05 comp=7.19e-15
+  it=218 mu=8.00e-04 pinf=6.02e-12 dinf=2.42e-05 comp=7.19e-15
+  it=219 mu=8.00e-04 pinf=3.94e-12 dinf=1.95e-05 comp=3.20e-15
+  it=220 mu=8.00e-04 pinf=3.94e-12 dinf=1.95e-05 comp=3.20e-15
+  it=221 mu=8.00e-04 pinf=2.65e-12 dinf=1.59e-05 comp=1.46e-15
+  it=222 mu=8.00e-04 pinf=2.65e-12 dinf=1.59e-05 comp=1.46e-15
+  it=223 mu=8.00e-04 pinf=1.83e-12 dinf=1.32e-05 comp=6.92e-16
+  it=224 mu=8.00e-04 pinf=1.83e-12 dinf=1.32e-05 comp=6.92e-16
+  it=225 mu=8.00e-04 pinf=1.28e-12 dinf=1.19e-05 comp=3.38e-16
+  it=226 mu=8.00e-04 pinf=1.28e-12 dinf=1.19e-05 comp=3.38e-16
+  it=227 mu=8.00e-04 pinf=9.19e-13 dinf=1.07e-05 comp=1.79e-16
+  it=228 mu=8.00e-04 pinf=9.19e-13 dinf=1.07e-05 comp=1.79e-16
+  it=229 mu=8.00e-04 pinf=6.68e-13 dinf=9.69e-06 comp=1.30e-16
+  it=230 mu=8.00e-04 pinf=6.68e-13 dinf=9.69e-06 comp=1.30e-16
+  it=231 mu=8.00e-04 pinf=4.92e-13 dinf=8.71e-06 comp=9.66e-17
+  it=232 mu=8.00e-04 pinf=4.92e-13 dinf=8.71e-06 comp=9.66e-17
+  it=233 mu=8.00e-04 pinf=3.66e-13 dinf=7.81e-06 comp=7.32e-17
+  it=234 mu=1.60e-04 pinf=3.66e-13 dinf=7.81e-06 comp=6.40e-04
+  it=235 mu=1.60e-04 pinf=8.61e-12 dinf=1.25e-05 comp=8.91e-10
+  it=236 mu=1.60e-04 pinf=4.01e-13 dinf=6.35e-06 comp=6.89e-16
+  it=237 mu=1.60e-04 pinf=4.01e-13 dinf=6.35e-06 comp=6.89e-16
+  it=238 mu=1.60e-04 pinf=2.59e-13 dinf=5.07e-06 comp=6.00e-17
+  it=239 mu=1.60e-04 pinf=2.59e-13 dinf=5.07e-06 comp=6.00e-17
+  it=240 mu=1.60e-04 pinf=1.70e-13 dinf=4.09e-06 comp=2.68e-17
+  it=241 mu=1.60e-04 pinf=1.70e-13 dinf=4.09e-06 comp=2.68e-17
+  it=242 mu=1.60e-04 pinf=1.12e-13 dinf=3.35e-06 comp=1.23e-17
+  it=243 mu=1.60e-04 pinf=1.12e-13 dinf=3.35e-06 comp=1.23e-17
+  it=244 mu=1.60e-04 pinf=7.77e-14 dinf=2.78e-06 comp=5.83e-18
+  it=245 mu=1.60e-04 pinf=7.77e-14 dinf=2.78e-06 comp=5.83e-18
+  it=246 mu=1.60e-04 pinf=5.46e-14 dinf=2.52e-06 comp=2.87e-18
+  it=247 mu=1.60e-04 pinf=5.46e-14 dinf=2.52e-06 comp=2.87e-18
+  it=248 mu=1.60e-04 pinf=3.86e-14 dinf=2.28e-06 comp=1.63e-18
+  it=249 mu=1.60e-04 pinf=3.86e-14 dinf=2.28e-06 comp=1.63e-18
+  it=250 mu=1.60e-04 pinf=2.75e-14 dinf=2.06e-06 comp=1.17e-18
+  it=251 mu=1.60e-04 pinf=2.75e-14 dinf=2.06e-06 comp=1.17e-18
+  it=252 mu=1.60e-04 pinf=2.04e-14 dinf=1.85e-06 comp=8.40e-19
+  it=253 mu=1.60e-04 pinf=2.04e-14 dinf=1.85e-06 comp=8.40e-19
+  it=254 mu=1.60e-04 pinf=1.71e-14 dinf=1.66e-06 comp=6.51e-19
+  it=255 mu=1.60e-04 pinf=1.71e-14 dinf=1.66e-06 comp=6.51e-19
+  it=256 mu=1.60e-04 pinf=1.47e-14 dinf=1.48e-06 comp=5.42e-19
+  it=257 mu=3.20e-05 pinf=1.47e-14 dinf=1.48e-06 comp=1.28e-04
+  it=258 mu=3.20e-05 pinf=1.72e-12 dinf=2.43e-06 comp=3.50e-11
+  it=259 mu=3.20e-05 pinf=1.55e-14 dinf=1.20e-06 comp=5.29e-18
+  it=260 mu=3.20e-05 pinf=1.55e-14 dinf=1.20e-06 comp=5.29e-18
+  it=261 mu=3.20e-05 pinf=1.12e-14 dinf=9.57e-07 comp=4.54e-19
+  it=262 mu=3.20e-05 pinf=1.12e-14 dinf=9.57e-07 comp=4.54e-19
+  it=263 mu=3.20e-05 pinf=8.86e-15 dinf=7.71e-07 comp=2.03e-19
+  it=264 mu=3.20e-05 pinf=8.86e-15 dinf=7.71e-07 comp=2.03e-19
+  it=265 mu=3.20e-05 pinf=7.11e-15 dinf=6.29e-07 comp=8.81e-20
+  it=266 mu=3.20e-05 pinf=7.11e-15 dinf=6.29e-07 comp=8.81e-20
+  it=267 mu=3.20e-05 pinf=6.11e-15 dinf=5.19e-07 comp=4.07e-20
+  it=268 mu=3.20e-05 pinf=6.11e-15 dinf=5.19e-07 comp=4.07e-20
+  it=269 mu=3.20e-05 pinf=5.44e-15 dinf=4.64e-07 comp=2.03e-20
+  it=270 mu=3.20e-05 pinf=5.44e-15 dinf=4.64e-07 comp=2.03e-20
+  it=271 mu=3.20e-05 pinf=4.88e-15 dinf=4.20e-07 comp=1.36e-20
+  it=272 mu=3.20e-05 pinf=4.88e-15 dinf=4.20e-07 comp=1.36e-20
+  it=273 mu=3.20e-05 pinf=4.00e-15 dinf=3.79e-07 comp=6.78e-21
+  it=274 mu=3.20e-05 pinf=4.00e-15 dinf=3.79e-07 comp=6.78e-21
+  it=275 mu=3.20e-05 pinf=3.55e-15 dinf=3.41e-07 comp=6.78e-21
+  it=276 mu=3.20e-05 pinf=3.55e-15 dinf=3.41e-07 comp=6.78e-21
+  it=277 mu=3.20e-05 pinf=3.44e-15 dinf=3.06e-07 comp=1.36e-20
+  it=278 mu=6.40e-06 pinf=3.44e-15 dinf=3.06e-07 comp=2.56e-05
+  it=279 mu=6.40e-06 pinf=3.44e-13 dinf=4.94e-07 comp=1.42e-12
+  it=280 mu=6.40e-06 pinf=3.33e-15 dinf=2.51e-07 comp=4.40e-20
+  it=281 mu=6.40e-06 pinf=3.33e-15 dinf=2.51e-07 comp=4.40e-20
+  it=282 mu=6.40e-06 pinf=2.35e-15 dinf=2.00e-07 comp=3.39e-21
+  it=283 mu=6.40e-06 pinf=2.35e-15 dinf=2.00e-07 comp=3.39e-21
+  it=284 mu=6.40e-06 pinf=1.86e-15 dinf=1.61e-07 comp=2.54e-21
+  it=285 mu=6.40e-06 pinf=1.86e-15 dinf=1.61e-07 comp=2.54e-21
+  it=286 mu=6.40e-06 pinf=1.78e-15 dinf=1.32e-07 comp=8.47e-22
+  it=287 mu=6.40e-06 pinf=1.78e-15 dinf=1.32e-07 comp=8.47e-22
+  it=288 mu=6.40e-06 pinf=1.78e-15 dinf=1.09e-07 comp=1.69e-21
+  it=289 mu=6.40e-06 pinf=1.78e-15 dinf=1.09e-07 comp=1.69e-21
+  it=290 mu=6.40e-06 pinf=1.78e-15 dinf=9.82e-08 comp=8.47e-22
+  it=291 mu=6.40e-06 pinf=1.78e-15 dinf=9.82e-08 comp=8.47e-22
+  it=292 mu=6.40e-06 pinf=1.78e-15 dinf=8.88e-08 comp=8.47e-22
+  it=293 mu=6.40e-06 pinf=1.78e-15 dinf=8.88e-08 comp=8.47e-22
+  it=294 mu=6.40e-06 pinf=1.94e-15 dinf=8.01e-08 comp=8.47e-22
+  it=295 mu=6.40e-06 pinf=1.94e-15 dinf=8.01e-08 comp=8.47e-22
+  it=296 mu=6.40e-06 pinf=1.78e-15 dinf=7.20e-08 comp=8.47e-22
+  it=297 mu=6.40e-06 pinf=1.78e-15 dinf=7.20e-08 comp=8.47e-22
+  it=298 mu=6.40e-06 pinf=1.78e-15 dinf=6.46e-08 comp=8.47e-22
+  it=299 mu=6.40e-06 pinf=1.78e-15 dinf=6.46e-08 comp=8.47e-22
+  it=300 mu=6.40e-06 pinf=1.78e-15 dinf=5.78e-08 comp=1.69e-21
+  it=301 mu=1.28e-06 pinf=1.78e-15 dinf=5.78e-08 comp=5.12e-06
+  it=302 mu=1.28e-06 pinf=6.88e-14 dinf=9.58e-08 comp=5.59e-14
+  it=303 mu=1.28e-06 pinf=1.78e-15 dinf=4.74e-08 comp=6.35e-22
+  it=304 mu=1.28e-06 pinf=1.78e-15 dinf=4.74e-08 comp=6.35e-22
+  it=305 mu=1.28e-06 pinf=1.78e-15 dinf=3.77e-08 comp=2.12e-22
+  it=306 mu=1.28e-06 pinf=1.78e-15 dinf=3.77e-08 comp=2.12e-22
+  it=307 mu=1.28e-06 pinf=1.78e-15 dinf=3.03e-08 comp=2.12e-22
+  it=308 mu=1.28e-06 pinf=1.78e-15 dinf=3.03e-08 comp=2.12e-22
+  it=309 mu=1.28e-06 pinf=1.78e-15 dinf=2.47e-08 comp=2.12e-22
+  it=310 mu=1.28e-06 pinf=1.78e-15 dinf=2.47e-08 comp=2.12e-22
+  it=311 mu=1.28e-06 pinf=1.78e-15 dinf=2.03e-08 comp=2.12e-22
+  it=312 mu=1.28e-06 pinf=1.78e-15 dinf=2.03e-08 comp=2.12e-22
+  it=313 mu=1.28e-06 pinf=1.78e-15 dinf=1.79e-08 comp=2.12e-22
+  it=314 mu=1.28e-06 pinf=1.78e-15 dinf=1.79e-08 comp=2.12e-22
+  it=315 mu=1.28e-06 pinf=1.78e-15 dinf=1.63e-08 comp=2.12e-22
+  it=316 mu=1.28e-06 pinf=1.78e-15 dinf=1.63e-08 comp=2.12e-22
+  it=317 mu=1.28e-06 pinf=1.78e-15 dinf=1.47e-08 comp=2.12e-22
+  it=318 mu=1.28e-06 pinf=1.78e-15 dinf=1.47e-08 comp=2.12e-22
+  it=319 mu=1.28e-06 pinf=1.78e-15 dinf=1.32e-08 comp=2.12e-22
+  it=320 mu=1.28e-06 pinf=1.78e-15 dinf=1.32e-08 comp=2.12e-22
+  it=321 mu=1.28e-06 pinf=1.78e-15 dinf=1.18e-08 comp=2.12e-22
+  it=322 mu=2.56e-07 pinf=1.78e-15 dinf=1.18e-08 comp=1.02e-06
+  it=323 mu=2.56e-07 pinf=1.38e-14 dinf=1.94e-08 comp=2.28e-15
+  it=324 mu=2.56e-07 pinf=1.78e-15 dinf=9.86e-09 comp=5.29e-23
+  it=325 mu=2.56e-07 pinf=1.78e-15 dinf=9.86e-09 comp=5.29e-23
+  it=326 mu=2.56e-07 pinf=1.78e-15 dinf=7.83e-09 comp=5.29e-23
+  it=327 mu=2.56e-07 pinf=1.78e-15 dinf=7.83e-09 comp=5.29e-23
+  it=328 mu=2.56e-07 pinf=1.78e-15 dinf=6.30e-09 comp=5.29e-23
+  it=329 mu=2.56e-07 pinf=1.78e-15 dinf=6.30e-09 comp=5.29e-23
+  it=330 mu=2.56e-07 pinf=1.78e-15 dinf=5.14e-09 comp=5.29e-23
+  it=331 mu=2.56e-07 pinf=1.78e-15 dinf=5.14e-09 comp=5.29e-23
+  it=332 mu=2.56e-07 pinf=1.78e-15 dinf=4.24e-09 comp=5.29e-23
+  it=333 mu=2.56e-07 pinf=1.78e-15 dinf=4.24e-09 comp=5.29e-23
+  it=334 mu=2.56e-07 pinf=1.78e-15 dinf=3.76e-09 comp=5.29e-23
+  it=335 mu=2.56e-07 pinf=1.78e-15 dinf=3.76e-09 comp=5.29e-23
+  it=336 mu=2.56e-07 pinf=1.78e-15 dinf=3.41e-09 comp=5.29e-23
+  it=337 mu=2.56e-07 pinf=1.78e-15 dinf=3.41e-09 comp=5.29e-23
+  it=338 mu=2.56e-07 pinf=1.78e-15 dinf=3.07e-09 comp=5.29e-23
+  it=339 mu=2.56e-07 pinf=1.78e-15 dinf=3.07e-09 comp=5.29e-23
+  it=340 mu=2.56e-07 pinf=1.78e-15 dinf=2.77e-09 comp=5.29e-23
+  it=341 mu=2.56e-07 pinf=1.78e-15 dinf=2.77e-09 comp=5.29e-23
+  it=342 mu=2.56e-07 pinf=1.78e-15 dinf=2.48e-09 comp=5.29e-23
+  it=343 mu=5.12e-08 pinf=1.78e-15 dinf=2.48e-09 comp=2.05e-07
+  it=344 mu=5.12e-08 pinf=2.89e-15 dinf=3.99e-09 comp=9.14e-17
+  it=345 mu=5.12e-08 pinf=1.78e-15 dinf=2.03e-09 comp=6.62e-24
+  it=346 mu=5.12e-08 pinf=1.78e-15 dinf=2.03e-09 comp=6.62e-24
+  it=347 mu=5.12e-08 pinf=1.78e-15 dinf=1.62e-09 comp=1.32e-23
+  it=348 mu=5.12e-08 pinf=1.78e-15 dinf=1.62e-09 comp=1.32e-23
+  it=349 mu=5.12e-08 pinf=1.78e-15 dinf=1.31e-09 comp=6.62e-24
+  it=350 mu=5.12e-08 pinf=1.78e-15 dinf=1.31e-09 comp=6.62e-24
+  it=351 mu=5.12e-08 pinf=1.78e-15 dinf=1.07e-09 comp=6.62e-24
+  it=352 mu=5.12e-08 pinf=1.78e-15 dinf=1.07e-09 comp=6.62e-24
+  it=353 mu=5.12e-08 pinf=1.78e-15 dinf=8.86e-10 comp=6.62e-24
+  it=354 mu=5.12e-08 pinf=1.78e-15 dinf=8.86e-10 comp=6.62e-24
+  it=355 mu=5.12e-08 pinf=1.78e-15 dinf=8.03e-10 comp=6.62e-24
+  it=356 mu=5.12e-08 pinf=1.78e-15 dinf=8.03e-10 comp=6.62e-24
+  it=357 mu=5.12e-08 pinf=1.78e-15 dinf=7.27e-10 comp=1.32e-23
+  it=358 mu=5.12e-08 pinf=1.78e-15 dinf=7.27e-10 comp=1.32e-23
+  it=359 mu=5.12e-08 pinf=1.78e-15 dinf=6.55e-10 comp=6.62e-24
+  it=360 mu=5.12e-08 pinf=1.78e-15 dinf=6.55e-10 comp=6.62e-24
+  it=361 mu=5.12e-08 pinf=1.78e-15 dinf=5.89e-10 comp=1.32e-23
+  it=362 mu=5.12e-08 pinf=1.78e-15 dinf=5.89e-10 comp=1.32e-23
+  it=363 mu=5.12e-08 pinf=1.78e-15 dinf=5.28e-10 comp=6.62e-24
+  it=364 mu=5.12e-08 pinf=1.78e-15 dinf=5.28e-10 comp=6.62e-24
+  it=365 mu=5.12e-08 pinf=1.78e-15 dinf=4.73e-10 comp=6.62e-24
+  it=366 mu=1.02e-08 pinf=1.78e-15 dinf=4.73e-10 comp=4.10e-08
+  it=367 mu=1.02e-08 pinf=1.78e-15 dinf=7.75e-10 comp=3.58e-18
+  it=368 mu=1.02e-08 pinf=1.78e-15 dinf=3.85e-10 comp=1.65e-24
+  it=369 mu=1.02e-08 pinf=1.78e-15 dinf=3.85e-10 comp=1.65e-24
+  it=370 mu=1.02e-08 pinf=1.78e-15 dinf=3.06e-10 comp=1.65e-24
+  it=371 mu=1.02e-08 pinf=1.78e-15 dinf=3.06e-10 comp=1.65e-24
+  it=372 mu=1.02e-08 pinf=1.78e-15 dinf=3.06e-10 comp=1.65e-24
+  it=373 mu=1.02e-08 pinf=1.78e-15 dinf=3.06e-10 comp=1.65e-24
+  it=374 mu=1.02e-08 pinf=1.78e-15 dinf=3.06e-10 comp=1.65e-24
+  it=375 mu=1.02e-08 pinf=3.55e-15 dinf=3.06e-10 comp=3.31e-24
+  it=376 mu=1.02e-08 pinf=3.55e-15 dinf=3.06e-10 comp=3.31e-24
+  it=377 mu=1.02e-08 pinf=1.78e-15 dinf=2.46e-10 comp=1.65e-24
+  it=378 mu=1.02e-08 pinf=1.78e-15 dinf=2.46e-10 comp=1.65e-24
+  it=379 mu=1.02e-08 pinf=1.78e-15 dinf=2.46e-10 comp=1.65e-24
+  it=380 mu=1.02e-08 pinf=1.78e-15 dinf=2.46e-10 comp=1.65e-24
+  it=381 mu=1.02e-08 pinf=1.78e-15 dinf=2.46e-10 comp=1.65e-24
+  it=382 mu=1.02e-08 pinf=1.78e-15 dinf=2.01e-10 comp=1.65e-24
+  it=383 mu=1.02e-08 pinf=1.78e-15 dinf=2.01e-10 comp=1.65e-24
+  it=384 mu=1.02e-08 pinf=1.78e-15 dinf=2.01e-10 comp=1.65e-24
+  it=385 mu=1.02e-08 pinf=2.66e-15 dinf=2.01e-10 comp=1.65e-24
+  it=386 mu=1.02e-08 pinf=3.55e-15 dinf=2.01e-10 comp=3.31e-24
+  it=387 mu=1.02e-08 pinf=4.00e-15 dinf=2.01e-10 comp=3.31e-24
+  it=388 mu=1.02e-08 pinf=4.66e-15 dinf=2.01e-10 comp=3.31e-24
+  it=389 mu=1.02e-08 pinf=5.33e-15 dinf=2.01e-10 comp=3.31e-24
+  it=390 mu=1.02e-08 pinf=5.33e-15 dinf=2.01e-10 comp=3.31e-24
+  it=391 mu=1.02e-08 pinf=5.66e-15 dinf=2.01e-10 comp=3.31e-24
+  it=392 mu=1.02e-08 pinf=7.11e-15 dinf=2.02e-10 comp=3.31e-24
+  it=393 mu=1.02e-08 pinf=7.11e-15 dinf=2.02e-10 comp=3.31e-24
+  it=394 mu=1.02e-08 pinf=7.11e-15 dinf=2.02e-10 comp=3.31e-24
+  it=395 mu=1.02e-08 pinf=1.78e-15 dinf=1.66e-10 comp=1.65e-24
+  it=396 mu=1.02e-08 pinf=1.78e-15 dinf=1.66e-10 comp=3.31e-24
+  it=397 mu=1.02e-08 pinf=3.55e-15 dinf=1.66e-10 comp=4.96e-24
+  it=398 mu=1.02e-08 pinf=1.78e-15 dinf=1.66e-10 comp=3.31e-24
+  it=399 mu=1.02e-08 pinf=3.55e-15 dinf=1.66e-10 comp=4.96e-24
+  it=400 mu=1.02e-08 pinf=3.55e-15 dinf=1.66e-10 comp=4.96e-24
+  it=401 mu=1.02e-08 pinf=4.44e-15 dinf=1.66e-10 comp=6.62e-24
+  it=402 mu=1.02e-08 pinf=4.44e-15 dinf=1.66e-10 comp=6.62e-24
+  it=403 mu=1.02e-08 pinf=1.78e-15 dinf=1.48e-10 comp=1.65e-24
+  it=404 mu=1.02e-08 pinf=1.78e-15 dinf=1.48e-10 comp=1.65e-24
+  it=405 mu=1.02e-08 pinf=1.78e-15 dinf=1.34e-10 comp=1.65e-24
+  it=406 mu=1.02e-08 pinf=1.78e-15 dinf=1.34e-10 comp=1.65e-24
+  it=407 mu=1.02e-08 pinf=1.78e-15 dinf=1.34e-10 comp=1.65e-24
+  it=408 mu=1.02e-08 pinf=3.55e-15 dinf=1.34e-10 comp=3.31e-24
+  it=409 mu=1.02e-08 pinf=2.66e-15 dinf=1.34e-10 comp=4.96e-24
+  it=410 mu=1.02e-08 pinf=2.66e-15 dinf=1.34e-10 comp=4.96e-24
+  it=411 mu=1.02e-08 pinf=2.66e-15 dinf=1.34e-10 comp=4.96e-24
+  it=412 mu=1.02e-08 pinf=2.66e-15 dinf=1.34e-10 comp=4.96e-24
+  it=413 mu=1.02e-08 pinf=3.55e-15 dinf=1.34e-10 comp=6.62e-24
+  it=414 mu=1.02e-08 pinf=3.55e-15 dinf=1.34e-10 comp=8.27e-24
+  it=415 mu=1.02e-08 pinf=3.55e-15 dinf=1.34e-10 comp=8.27e-24
+  it=416 mu=1.02e-08 pinf=3.55e-15 dinf=1.34e-10 comp=8.27e-24
+  it=417 mu=1.02e-08 pinf=3.55e-15 dinf=1.34e-10 comp=8.27e-24
+  it=418 mu=1.02e-08 pinf=5.33e-15 dinf=1.34e-10 comp=8.27e-24
+  it=419 mu=1.02e-08 pinf=5.33e-15 dinf=1.34e-10 comp=9.93e-24
+  it=420 mu=1.02e-08 pinf=5.33e-15 dinf=1.34e-10 comp=9.93e-24
+  it=421 mu=1.02e-08 pinf=1.78e-15 dinf=1.21e-10 comp=1.65e-24
+  it=422 mu=1.02e-08 pinf=1.78e-15 dinf=1.21e-10 comp=1.65e-24
+  it=423 mu=1.02e-08 pinf=1.78e-15 dinf=1.21e-10 comp=1.65e-24
+  it=424 mu=1.02e-08 pinf=3.55e-15 dinf=1.21e-10 comp=1.65e-24
+  it=425 mu=1.02e-08 pinf=3.55e-15 dinf=1.21e-10 comp=1.65e-24
+  it=426 mu=1.02e-08 pinf=3.55e-15 dinf=1.21e-10 comp=1.65e-24
+  it=427 mu=1.02e-08 pinf=3.55e-15 dinf=1.21e-10 comp=1.65e-24
+  it=428 mu=1.02e-08 pinf=3.55e-15 dinf=1.21e-10 comp=1.65e-24
+  it=429 mu=1.02e-08 pinf=1.78e-15 dinf=1.09e-10 comp=1.65e-24
+  it=430 mu=1.02e-08 pinf=1.78e-15 dinf=1.09e-10 comp=1.65e-24
+  it=431 mu=1.02e-08 pinf=1.78e-15 dinf=1.09e-10 comp=1.65e-24
+  it=432 mu=1.02e-08 pinf=1.78e-15 dinf=9.74e-11 comp=1.65e-24
+  it=433 mu=2.05e-09 pinf=1.78e-15 dinf=9.74e-11 comp=8.19e-09
+  it=434 mu=2.05e-09 pinf=3.55e-15 dinf=1.58e-10 comp=1.46e-19
+central path run: J=24.904759412486 iters=434 ok=True viol=8.88e-16 z_sum=37.378529402069 seconds=216.0
+written C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch05_direct\sec5_3_ip_newton\python\..\results\central_path_python.csv (434 rows)
+sparsity experiment: dense vs banded LDL^T on the condensed KKT (trapezoid transcription; dense side = L-BFGS dense W, banded side = diagonal W = delta_w*I, documented)
+  N= 20: dim=  192 hbw(A)=   83 hbw(BtDB)= 0 hbw(KKT interleaved)=10 | dense(L-BFGS W)=0.0715s dense(diag W)=0.1096s banded(diag W)=0.171712s ratio=      0.4 | banded-vs-dense max diff=1.11e-08
+  N= 40: dim=  372 hbw(A)=  163 hbw(BtDB)= 0 hbw(KKT interleaved)=10 | dense(L-BFGS W)=0.9469s dense(diag W)=1.0123s banded(diag W)=0.260599s ratio=      3.6 | banded-vs-dense max diff=4.53e-09
+  N= 80: dim=  732 hbw(A)=  323 hbw(BtDB)= 0 hbw(KKT interleaved)=10 | dense(L-BFGS W)=6.6307s dense(diag W)=6.4611s banded(diag W)=0.688246s ratio=      9.6 | banded-vs-dense max diff=7.35e-09
+  N=160: dim= 1452 hbw(A)=  643 hbw(BtDB)= 0 hbw(KKT interleaved)=10 | dense(L-BFGS W)=47.0119s dense(diag W)=52.8434s banded(diag W)=0.749717s ratio=     62.7 | banded-vs-dense max diff=1.13e-08
+written C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch05_direct\sec5_3_ip_newton\python\..\results\speedup_53_dense_vs_banded.csv
+parallel assembly N=160: Frobenius norm of the Jacobian = 3.616198605542e+01
+  workers=1: median=0.037681s speedup=1.000 samples=['0.037681', '0.083379', '0.027505']
+  workers=2: median=0.369752s speedup=0.102 samples=['0.400192', '0.369752', '0.244295']
+  workers=4: median=0.180814s speedup=0.208 samples=['0.180814', '0.213770', '0.172855']
+  workers=8: median=0.364307s speedup=0.103 samples=['0.364307', '0.380219', '0.249415']
+written C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch05_direct\sec5_3_ip_newton\python\..\results\speedup_53_python.csv
+tiny QP: PASS; z_sum=2.000000000000

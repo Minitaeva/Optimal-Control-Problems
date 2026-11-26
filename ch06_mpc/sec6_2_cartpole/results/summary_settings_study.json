@@ -1,0 +1,11 @@
+{
+  "design": "terminal P = DARE solution, phi0 = 0.2",
+  "runs": [
+    {"N": 20, "Ts": 0.01, "J": 3.850146278094, "max_abs_u": 5.693833691221, "active_bound_steps": 0, "dev_from_LQR": 5.140e-11},
+    {"N": 5, "Ts": 0.01, "J": 3.850146278093, "max_abs_u": 5.693833691183, "active_bound_steps": 0, "dev_from_LQR": 1.351e-11},
+    {"N": 10, "Ts": 0.01, "J": 3.850146278093, "max_abs_u": 5.693833691198, "active_bound_steps": 0, "dev_from_LQR": 2.820e-11},
+    {"N": 40, "Ts": 0.01, "J": 3.850146278094, "max_abs_u": 5.693833691249, "active_bound_steps": 0, "dev_from_LQR": 7.932e-11},
+    {"N": 10, "Ts": 0.02, "J": 3.855526716923, "max_abs_u": 5.528740461882, "active_bound_steps": 0, "dev_from_LQR": 2.231e-11},
+    {"N": 20, "Ts": 0.02, "J": 3.855526716923, "max_abs_u": 5.528740461894, "active_bound_steps": 0, "dev_from_LQR": 3.411e-11}
+  ]
+}

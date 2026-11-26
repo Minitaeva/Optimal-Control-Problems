@@ -1,0 +1,23 @@
+{
+  "n_data": 20000,
+  "n_train": 18000,
+  "epochs": 600,
+  "hid": 48,
+  "B_kin": 0.25,
+  "period": 0.25,
+  "mae_nominal": 0.005493260170575708,
+  "mae_residual_torch": 0.0011636904487632032,
+  "mae_residual_own": 0.0011805461371153518,
+  "coverage_torch": 0.7881603250841029,
+  "coverage_own": 0.7850918943473912,
+  "torch_vs_own_max_abs": 6.811090205527046e-05,
+  "zsum_own_pred": 19.754171350987214,
+  "elapsed_seconds": 210.4689891000162,
+  "environment": {
+    "python": "3.14.7",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel"
+  }
+}

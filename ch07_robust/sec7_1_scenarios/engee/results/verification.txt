@@ -1,0 +1,6 @@
+Engee block-model verification (max abs deviation at matched nodes)
+  nominal vs DOP853 replay (401 nodes)           max|dc| = 2.566e-06   max|dT| = 4.314e-06
+  nominal vs traj_robust_0 (21 RK4 nodes)        max|dc| = 1.071e-07   max|dT| = 3.020e-07
+  nominal fine (MaxStep 5e-4) vs replay          max|dc| = 2.566e-06   max|dT| = 4.314e-06
+  hot (scen. 30, 0.4953/2.9827) vs traj_robust_30 max|dc| = 1.128e-07   max|dT| = 4.250e-07
+  cold (scen. 31, 0.3523/3.1160) vs traj_robust_31 max|dc| = 1.061e-07   max|dT| = 3.485e-07

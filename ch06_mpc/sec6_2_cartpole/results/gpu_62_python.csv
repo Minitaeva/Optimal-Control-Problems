@@ -1,0 +1,2 @@
+n_fleet,seconds_cpu_serial,seconds_gpu,seconds_gpu_s1,seconds_gpu_s2,seconds_gpu_s3,checksum_first_controls,max_du_vs_gi,ipm_iters
+32,0.026006,0.053674,0.053380,0.053674,0.060585,319.999999542983,1.037e-06,76

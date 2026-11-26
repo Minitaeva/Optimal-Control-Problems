@@ -1,0 +1,12 @@
+{
+  "scenario": "2_csharp", "N": 3, "Ts": 0.1, "Q": [500, 1], "R": 0.05,
+  "solver": "own SQP (damped BFGS, l1 merit) + own Goldfarb-Idnani QP, two-start protocol",
+  "iters_mean": 23.16, "iters_max": 39,
+  "J_closed_loop": 8.070833054770,
+  "T_peak": 1.350000000000,
+  "active_T_steps": 1,
+  "active_u_steps": 12,
+  "all_solved": true,
+  "solve_median_s": 2.142300E-003, "solve_max_s": 2.106974E-001,
+  "z_sum": 190.426215726333
+}

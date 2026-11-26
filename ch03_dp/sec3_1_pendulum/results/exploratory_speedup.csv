@@ -1,0 +1,13 @@
+language,workers,seconds,replicates,statistic
+python,1,0.657690,3,median
+python,2,0.689150,3,median
+python,4,1.519754,3,median
+python,8,2.167644,3,median
+csharp,1,0.611791,3,median
+csharp,2,0.536609,3,median
+csharp,4,0.499867,3,median
+csharp,8,0.390824,3,median
+julia,1,4.681552,1,single_after_warmup
+julia,2,3.260062,1,single_after_warmup
+julia,4,3.054486,1,single_after_warmup
+julia,8,2.453777,1,single_after_warmup

@@ -1,0 +1,19 @@
+{
+  "section": "sec7_2_tube_mpc layer B (CSTR)",
+  "platform": "julia",
+  "ancillary": "per-step linearization LQR",
+  "w0p005_fb": {"T_peak": 1.162365666, "violations": 0, "T_final": 1.147286901},
+  "w0p005_fb_mc": {"T_peak_max": 1.184758755, "violations_total": 0, "T_final_mean": 1.143419098},
+  "w0p005_open": {"T_peak": 1.162622335, "violations": 0, "T_final": 1.147466093},
+  "w0p005_open_mc": {"T_peak_max": 1.180182677, "violations_total": 0, "T_final_mean": 1.145171910},
+  "w0p01_fb": {"T_peak": 1.162796094, "violations": 0, "T_final": 1.144592421},
+  "w0p01_fb_mc": {"T_peak_max": 1.190629588, "violations_total": 0, "T_final_mean": 1.139832685},
+  "w0p01_open": {"T_peak": 1.163309412, "violations": 0, "T_final": 1.144950944},
+  "w0p01_open_mc": {"T_peak_max": 1.185546868, "violations_total": 0, "T_final_mean": 1.142492853},
+  "w0p02_fb": {"T_peak": 1.172797755, "violations": 0, "T_final": 1.139203979},
+  "w0p02_fb_mc": {"T_peak_max": 1.202370130, "violations_total": 0, "T_final_mean": 1.132655276},
+  "w0p02_open": {"T_peak": 1.174147874, "violations": 0, "T_final": 1.139921559},
+  "w0p02_open_mc": {"T_peak_max": 1.196276112, "violations_total": 0, "T_final_mean": 1.137132738},
+  "z_sum": "3.432338595327",
+  "wall_s": 20.8
+}

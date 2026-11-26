@@ -1,0 +1,10 @@
+{
+  "setting": "N=20 Ts=0.01 phi0=0.2 terminal=true", "Q": "diag(1,0.1,10,0.1)", "R": 1,
+  "solver": "own Goldfarb-Idnani dual active-set QP (condensed)",
+  "J_closed_loop": 3.850146278094,
+  "max_abs_u": 5.693833691221,
+  "active_bound_steps": 0,
+  "rho_Ad_BdK": 0.993254638932, "stability_margin_last10": 5.259e-02, "stable": true,
+  "max_dev_from_LQR_inactive_steps": 5.140e-11,
+  "solve_median_s": 1.393000e-04, "solve_max_s": 1.306574e-01
+}

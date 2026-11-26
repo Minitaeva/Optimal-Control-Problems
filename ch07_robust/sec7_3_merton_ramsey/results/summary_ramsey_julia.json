@@ -1,0 +1,11 @@
+{
+  "section": "sec7_3_merton_ramsey (Ramsey)",
+  "platform": "julia",
+  "turnpike": {"k_star": 2.454719187, "c_star": 0.531855824},
+  "shooting_feedback": [0.359112699, 0.531855824, 0.805549194],
+  "vi_vs_shooting": [0.001467521, 0.004507253, -0.005511831],
+  "vi_iters": 54574, "vi_candidate_step": 0.016842101, "h_step": 0.018333492,
+  "k_end_shooting": 2.362313271, "k_end_vi": 2.432467869,
+  "z_sum": "260.125725470482",
+  "wall_s": 214.3
+}

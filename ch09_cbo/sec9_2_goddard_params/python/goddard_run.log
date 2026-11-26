@@ -1,0 +1,51 @@
+C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch09_cbo\sec9_2_goddard_params\python\goddard_cbo.py:117: RuntimeWarning: overflow encountered in multiply
+  D = DC * vv * vv * np.exp(a)
+C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch09_cbo\sec9_2_goddard_params\python\goddard_cbo.py:118: RuntimeWarning: overflow encountered in multiply
+  g = 1.0 / (hh * hh)
+C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch09_cbo\sec9_2_goddard_params\python\goddard_cbo.py:117: RuntimeWarning: overflow encountered in multiply
+  D = DC * vv * vv * np.exp(a)
+C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch09_cbo\sec9_2_goddard_params\python\goddard_cbo.py:118: RuntimeWarning: overflow encountered in multiply
+  g = 1.0 / (hh * hh)
+C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch09_cbo\sec9_2_goddard_params\python\goddard_cbo.py:117: RuntimeWarning: overflow encountered in multiply
+  D = DC * vv * vv * np.exp(a)
+C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch09_cbo\sec9_2_goddard_params\python\goddard_cbo.py:118: RuntimeWarning: overflow encountered in multiply
+  g = 1.0 / (hh * hh)
+C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch09_cbo\sec9_2_goddard_params\python\goddard_cbo.py:117: RuntimeWarning: overflow encountered in multiply
+  D = DC * vv * vv * np.exp(a)
+C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch09_cbo\sec9_2_goddard_params\python\goddard_cbo.py:118: RuntimeWarning: overflow encountered in multiply
+  g = 1.0 / (hh * hh)
+C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch09_cbo\sec9_2_goddard_params\python\goddard_cbo.py:119: RuntimeWarning: overflow encountered in divide
+  return vv, (TT - D) / mm - g, -TT / CC
+C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch09_cbo\sec9_2_goddard_params\python\goddard_cbo.py:117: RuntimeWarning: invalid value encountered in multiply
+  D = DC * vv * vv * np.exp(a)
+C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch09_cbo\sec9_2_goddard_params\python\goddard_cbo.py:117: RuntimeWarning: invalid value encountered in multiply
+  D = DC * vv * vv * np.exp(a)
+C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch09_cbo\sec9_2_goddard_params\python\goddard_cbo.py:143: RuntimeWarning: overflow encountered in multiply
+  v = v + HDT * (a[1] + 2.0 * b[1] + 2.0 * c[1] + d[1]) / 6.0
+C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch09_cbo\sec9_2_goddard_params\python\goddard_cbo.py:117: RuntimeWarning: overflow encountered in multiply
+  D = DC * vv * vv * np.exp(a)
+C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch09_cbo\sec9_2_goddard_params\python\goddard_cbo.py:118: RuntimeWarning: overflow encountered in multiply
+  g = 1.0 / (hh * hh)
+{
+ "seed": 20260704,
+ "ndim": 8,
+ "npar": 50,
+ "niter": 400,
+ "dt": 0.05,
+ "lam": 1.0,
+ "sig0": 2.5,
+ "R": 16,
+ "tf": 0.19885626210374738,
+ "nsteps": 800,
+ "mu_m": 1000.0,
+ "mu_v": 100.0,
+ "hstar_ch2": 1.0128369183192143,
+ "t1_ch2": 0.023509684042974734,
+ "t2_ch2": 0.0726707434412696,
+ "h_final_mean": 1.0110321319598092,
+ "h_final_best": 1.0126658894080947,
+ "h_final_worst": 1.0069246952900908,
+ "success_5e-4": 2,
+ "checksum": -16.176514111356944,
+ "seconds": 605.5757209000003
+}

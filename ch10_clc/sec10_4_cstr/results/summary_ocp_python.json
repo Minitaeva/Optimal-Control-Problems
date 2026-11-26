@@ -1,0 +1,22 @@
+{
+  "J_model_hybrid": 0.03311635237660361,
+  "J_model_nominal": 0.029624136244556926,
+  "J_truth_hybrid": 0.034497320638146554,
+  "J_truth_nominal": 0.0544016242030736,
+  "term_err_hybrid": [
+    -0.034118066781432366,
+    0.006199762394703434
+  ],
+  "term_err_nominal": [
+    -0.052983699529893125,
+    0.026493331360198713
+  ],
+  "zsum_us": 0.045186710046173695,
+  "environment": {
+    "python": "3.14.7",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel"
+  }
+}

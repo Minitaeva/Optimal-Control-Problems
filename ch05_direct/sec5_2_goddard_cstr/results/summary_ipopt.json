@@ -1,0 +1,5 @@
+{
+  "goddard_constrained": {"N": 400, "h_tf": 1.012836214118, "tf": 0.198978874484, "iters": 30, "ok": true, "seconds": 22.02, "q_active_nodes": 33, "nu_q_max": 5.220e-03},
+  "goddard_unconstrained": {"N": 400, "h_tf": 1.012836531019, "tf": 0.198852053297, "iters": 26, "ok": true, "seconds": 0.58, "vs_shooting_diff": 3.873e-07},
+  "cstr": {"N": 120, "J": 0.006396648188, "iters": 15, "ok": true, "seconds": 0.44, "T_max": 1.349999348772}
+}

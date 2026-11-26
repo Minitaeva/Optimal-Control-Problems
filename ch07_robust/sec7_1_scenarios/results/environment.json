@@ -1,0 +1,10 @@
+{
+ "host": "Intel Pentium 6405U @ 2.40 GHz, 2 cores / 4 threads, ~7.84 GiB usable RAM",
+ "os": "Windows 10 build 10.0.19045",
+ "python": "3.14.7",
+ "numpy": "2.5.3",
+ "scipy": "1.18.1",
+ "julia": "1.13.3 (JuMP, Ipopt)",
+ "dotnet": "9.0.304",
+ "note": "single-host reference machine of the book (as ch4-ch6); timing runs are sequential per platform"
+}

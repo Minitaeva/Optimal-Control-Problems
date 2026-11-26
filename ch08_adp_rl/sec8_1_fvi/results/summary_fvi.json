@@ -1,0 +1,29 @@
+{
+  "gamma": 0.98,
+  "step_cost": 0.05,
+  "vub": 2.499999999999998,
+  "n_samples": 6000,
+  "u_grid": 21,
+  "sweeps_rbf": 60,
+  "sweeps_mlp": 30,
+  "value_sum_rbf": 3420.6097317260874,
+  "value_sum_mlp_own": 5238.965233978398,
+  "z_sum_rbf": 113.49191032143833,
+  "z_sum_mlp_own": -86.10147111688488,
+  "rollout_rbf_reached": true,
+  "rollout_rbf_steps": 46,
+  "rollout_mlp_own_reached": true,
+  "rollout_mlp_own_steps": 32,
+  "rollout_mlp_torch_reached": true,
+  "rollout_mlp_torch_steps": 32,
+  "residual_final_rbf": 0.013416327578393426,
+  "residual_final_mlp_own": 0.009244751434691926,
+  "ch3_grid_rollout_time": 1.6500000000000001,
+  "mlp_own_weights_norm": 380.2013292216841,
+  "workers": 1,
+  "elapsed_seconds": 189.12989519999246,
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Windows-10-10.0.19045-SP0"
+  }
+}

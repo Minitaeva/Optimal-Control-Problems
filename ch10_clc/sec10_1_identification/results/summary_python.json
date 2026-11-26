@@ -1,0 +1,31 @@
+{
+  "n_data": 17729,
+  "n_train": 15956,
+  "epochs": 300,
+  "A_drift": 1.0,
+  "kappa": 0.1,
+  "mae_nominal": 0.16460694074482002,
+  "mae_residual": 0.0234750761565458,
+  "mae_residual_own": 0.023475058406238203,
+  "coverage": 0.8573870819157148,
+  "torch_vs_own_max_abs": 3.7429200425542763e-05,
+  "drift_10_30_60_nominal": [
+    2.528287166087739,
+    8.354813595775305,
+    18.624321028572055
+  ],
+  "drift_10_30_60_hybrid": [
+    0.19772217188560148,
+    1.5618419204561174,
+    19.366503937149837
+  ],
+  "zsum_own_pred": 869.7439143591714,
+  "elapsed_seconds": 69.91415860003326,
+  "environment": {
+    "python": "3.14.7",
+    "numpy": "2.5.3",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+    "logical_cpus": 4
+  }
+}

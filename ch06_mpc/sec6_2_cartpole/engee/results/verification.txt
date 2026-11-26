@@ -1,0 +1,10 @@
+Engee block-model verification (closed-loop discrete models, Ts = 0.01, discrete solver mode)
+cartpole_mpc.engee (phi0 = 0.2, bounds inactive) vs results/traj_mpc_python.csv
+  Engee row k (t = k*Ts, state at END of period k) compared to traj row k+1
+  max|Dx| = 5.063e-14  max|Ddotx| = 5.025e-14  max|Dphi| = 4.960e-14  max|Ddotphi| = 4.935e-14  (501 nodes)
+cartpole_mpc_constr.engee (phi0 = 0.5, bound active on 11 steps) vs results/traj_mpc_constr_python.csv
+  max|Dx| = 4.965e-13  max|Ddotx| = 4.994e-13  max|Dphi| = 4.891e-14  max|Ddotphi| = 4.916e-13  (501 nodes)
+open-loop replay of the recorded control is INVALID on this unstable plant: two independent
+high-accuracy integrators agree with each other to 1.5e-7 but depart from the recorded
+trajectory exponentially (1.6e-6 at t=1, 1.7e-3 at t=2.5; the pole falls by t ~ 4.5 s).
+run in Engee 26.11.2-H1; model files: engee/cartpole_mpc.engee, engee/cartpole_mpc_constr.engee

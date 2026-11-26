@@ -1,0 +1,31 @@
+{
+  "n_data": 17774,
+  "surrogate_mae": 0.004124709680739898,
+  "surrogate_max_err": 0.03170195100431866,
+  "clone_agreement_uniform": 0.8016756756756757,
+  "dagger_agreement": [
+    0.8016756756756757,
+    0.7314285714285714,
+    0.7502040816326531,
+    0.7444897959183674
+  ],
+  "clone_reached": false,
+  "clone_steps": 9,
+  "mb_reached": true,
+  "mb_steps": 34,
+  "mb_success_random32": 30,
+  "teacher_reached": true,
+  "teacher_steps": 32,
+  "drift_10_30_60": [
+    0.04870809560419609,
+    0.18068553538291643,
+    1.807832975527716
+  ],
+  "z_sum_mb_path": 615.458867103175,
+  "workers": 1,
+  "elapsed_seconds": 154.0615214999998,
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Windows-10-10.0.19045-SP0"
+  }
+}

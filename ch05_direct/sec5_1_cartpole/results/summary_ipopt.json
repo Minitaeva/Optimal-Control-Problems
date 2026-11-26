@@ -1,0 +1,5 @@
+{
+"trapezoid": {"J": 20.112893582172, "iters": 35, "ok": true},
+"hermite_simpson": {"J": 19.953284491047, "iters": 34, "ok": true},
+"bisection": {"tf_star": 1.395508}
+}

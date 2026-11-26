@@ -1,0 +1,2 @@
+dtype,seconds_median,seconds_s1,seconds_s2,seconds_s3,rmse_x_sum_kf,rmse_x_sum_ekf,J_mean_kf,J_mean_ekf,asym_max_kf,asym_max_ekf,mineig_min_kf,mineig_min_ekf
+fp64,6.6953,6.6953,6.6634,6.7105,0.251074213092,0.251120159775,6.334594885259,6.330343354909,0.000000000000,0.000000000000,0.000000116352,0.000000116124

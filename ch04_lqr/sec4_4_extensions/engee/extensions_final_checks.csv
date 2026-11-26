@@ -1,0 +1,11 @@
+mode,half,last_time,time_error,max_error,components
+finite,false,5.0,0.0,5.004330283497893e-14,all four
+finite,true,5.0,0.0,3.3843483793205564e-8,all four
+finite_inf,false,5.0,0.0,4.2243986086987206e-14,angle
+finite_inf,true,5.0,0.0,4.651057830540317e-9,angle
+finite_rec,false,5.0,0.0,4.629630012686903e-14,angle
+finite_rec,true,5.0,0.0,4.6497062450301385e-9,angle
+fixed,false,8.0,0.0,2.2756796447254146e-13,all four
+fixed,true,8.0,0.0,3.392649305933304e-8,all four
+scheduled,false,8.0,0.0,4.969635813978357e-14,angle
+scheduled,true,8.0,0.0,4.651069307470834e-9,angle

@@ -1,0 +1,15 @@
+tiny QP: J=2.000000000000 x=(1.000000001024,0.999999998976) lam=-1.999999993856 nu=1.228800004194e-08 iters=47 z_sum=2.000000000000
+tiny QP check |x-(1,1)|=1.02e-09 (analytic x=(1,1), lam=-2, nu=0) -> PASS
+sparsity experiment: dense vs banded LDL^T on the condensed KKT (trapezoid transcription; dense side = L-BFGS dense W, banded side = diagonal W = delta_w*I, documented)
+  N= 20: dim=  192 hbw(A)=   83 hbw(BtDB)= 0 hbw(KKT interleaved)=10 | dense(L-BFGS W)=0.1338s dense(diag W)=0.1927s banded(diag W)=0.000164s ratio=    816.1 | banded-vs-dense max diff=1.28e-08
+  N= 40: dim=  372 hbw(A)=  163 hbw(BtDB)= 0 hbw(KKT interleaved)=10 | dense(L-BFGS W)=0.8982s dense(diag W)=0.8825s banded(diag W)=0.000254s ratio=   3540.4 | banded-vs-dense max diff=1.31e-08
+  N= 80: dim=  732 hbw(A)=  323 hbw(BtDB)= 0 hbw(KKT interleaved)=10 | dense(L-BFGS W)=5.0766s dense(diag W)=4.9699s banded(diag W)=0.000791s ratio=   6417.2 | banded-vs-dense max diff=7.03e-09
+  N=160: dim= 1452 hbw(A)=  643 hbw(BtDB)= 0 hbw(KKT interleaved)=10 | dense(L-BFGS W)=36.1809s dense(diag W)=37.0448s banded(diag W)=0.001105s ratio=  32745.9 | banded-vs-dense max diff=7.39e-09
+written C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch05_direct\sec5_3_ip_newton\results\speedup_53_dense_vs_banded_julia.csv
+parallel assembly N=160: Frobenius norm of the Jacobian = 3.616198605542e+01
+  workers=1: median=0.009769s speedup=1.000 samples=[0.009769, 0.004970, 0.014995]
+  workers=2: median=0.015500s speedup=0.630 samples=[0.001882, 0.062832, 0.015500]
+  workers=4: median=0.002617s speedup=3.734 samples=[0.008712, 0.002617, 0.002331]
+  workers=8: median=0.080517s speedup=0.121 samples=[0.094070, 0.080517, 0.040972]
+written C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch05_direct\sec5_3_ip_newton\results\speedup_53_julia.csv
+tiny QP: PASS; z_sum=2.000000000000

@@ -1,0 +1,6 @@
+{
+ "host": "Intel Pentium 6405U @ 2.40 GHz, 2 cores / 4 threads, ~7.84 GiB usable RAM",
+ "os": "Windows 10 build 10.0.19045",
+ "python": "3.14.7",
+ "note": "single-host reference machine of the book (as ch4); timing runs are sequential per platform; other work may be active"
+}

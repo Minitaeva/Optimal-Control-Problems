@@ -1,0 +1,5 @@
+{
+  "goddard": {"N": 30, "h_tf": 1.012816416202, "tf": 0.198799249641, "iters": 27, "ok": true},
+  "goddard_unconstrained": {"N": 30, "h_tf": 1.012816770904, "tf": 0.198631051611, "iters": 17, "ok": true},
+  "cstr": {"N": 30, "J": 0.006378489812, "iters": 12, "ok": true}
+}

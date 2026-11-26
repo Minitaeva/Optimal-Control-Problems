@@ -1,0 +1,6 @@
+Engee block-model verification (cstr_mpc.engee, Tsit5, MaxStep 1e-3, RelTol 1e-9, AbsTol 1e-10, StopTime 10)
+replay of recorded u (WorkspaceArray cstr_u_wa from results/traj_mpc_python.csv) vs
+DOP853 dense replay (results/replay_continuous_python.csv), Engee output linearly interpolated to the DOP853 grid
+  max|dc| = 7.126e-08   max|dT| = 2.437e-07   (1001 matched nodes)
+  endpoints at t=10: Engee (c,T) = (0.7000088208, 1.1499815505); DOP853 ref = (0.7000088212, 1.1499815499)
+run in Engee 26.11.2-H1; model file: engee/cstr_mpc.engee

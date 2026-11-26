@@ -1,0 +1,18 @@
+{
+  "n_data": 17729,
+  "n_train": 15956,
+  "epochs": 300,
+  "A_drift": 1.0000,
+  "kappa": 0.1000,
+  "mae_nominal": 0.164606940745,
+  "mae_residual": 0.023475028268,
+  "mae_residual_own": 0.023475058406,
+  "coverage": 0.857387372844,
+  "flux_vs_own_max_abs": 3.582e-05,
+  "drift_10_30_60_nominal": [2.528287166088, 8.354813595775, 18.624321028572],
+  "drift_10_30_60_hybrid": [0.197727323918, 1.561854385901, 19.366709566945],
+  "zsum_own_pred": 869.743914359171,
+  "elapsed_seconds": 69.784,
+  "platform": "julia",
+  "environment": {"julia": "1.13.3", "flux": "0.16.10", "platform": "Windows-10-10.0.19045-SP0"}
+}

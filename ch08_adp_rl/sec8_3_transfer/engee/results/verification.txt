@@ -1,0 +1,19 @@
+Engee block-model verification, chapter 8 (18.11.2026)
+=======================================================
+pendulum_ac.engee (sec 8.2): rollout from (-pi, 0) under the Engee-trained clone
+  policy reaches the target in 47 steps -- identical to the frozen notebook clone
+  (summary_ac_julia.json clone_flux_steps = 47). Tsit5, MaxStep 5e-3 s,
+  RelTol 1e-9, AbsTol 1e-10, StopTime 4 s. max|u| = 3.0 (saturation).
+  Control rerun from the GUI-saved file reproduces 47 steps.
+
+robot_surrogate.engee (sec 8.3): true kinematics + surrogate predictions under
+  the frozen MB-planner commands (mb_commands.csv, 33 steps):
+  path vs path_true_mb.csv: max|dpx| = 3.749e-06, max|dpy| = 3.896e-06 (34 nodes);
+  final block (18.614085, 12.614084) vs ref (18.614088, 12.614088);
+  surrogate one-step along the rollout: mean 0.019, max 0.047
+  (held-out stats: MAE 0.00412, max 0.0317 -- rollout grazes wall gaps).
+  Tsit5, MaxStep 5e-3 s, RelTol 1e-9, AbsTol 1e-10, StopTime 16.5 s.
+
+Both models: Auto arrange applied, saved from the GUI, rerun after save.
+Scheme snapshots: figures/ch08/pendulum_ac_engee.pdf (non-rotated),
+figures/ch08/robot_surrogate_engee.pdf (sidewaysfigure).

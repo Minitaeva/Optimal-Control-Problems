@@ -1,0 +1,11 @@
+{
+  "cpu": "Intel(R) Pentium(R) CPU 6405U @ 2.40GHz",
+  "cores_physical": 2,
+  "cores_logical": 4,
+  "ram_bytes": 8416186368,
+  "os": "Windows 10.0.19045 x64 (Git Bash shell)",
+  "python": "3.14.7 (numpy 2.5.3)",
+  "julia": "1.13.3",
+  "dotnet": "9.0.304",
+  "note": "measured while other build agents were running concurrently; speedup medians are indicative, not clean"
+}

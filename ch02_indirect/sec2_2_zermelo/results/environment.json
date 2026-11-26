@@ -1,0 +1,6 @@
+{
+ "host": "Intel Pentium 6405U @ 2.40 GHz, 2 cores / 4 threads, ~7.84 GiB usable RAM",
+ "os": "Windows 10 build 10.0.19045",
+ "python": "3.14.7",
+ "note": "single-host reference machine of the book; the frozen speedup tables of ch2 (tab:brach_speedup here, tab:zermelo_speedup, tab:goddard_speedup, and the Section 2.4.3 experiment) were measured on this host; timing runs are strictly sequential per platform (python, then julia, then csharp); other work may be active; julia 1.13.3, .NET SDK 9.0.304"
+}

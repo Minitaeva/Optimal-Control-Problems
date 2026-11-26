@@ -1,0 +1,14 @@
+{
+  "J_model_hybrid": 0.033071975774,
+  "J_model_nominal": 0.029624137534,
+  "J_truth_hybrid": 0.034447451813,
+  "J_truth_nominal": 0.054402478189,
+  "term_err_hybrid": [-3.38743299889598948E-002, 5.89301787496809837E-003],
+  "term_err_nominal": [-5.29847242710431710E-002, 2.64923809966148838E-002],
+  "iters_hybrid": [52, 53],
+  "iters_nominal": [45, 46],
+  "ok_hybrid": [true, true],
+  "ok_nominal": [true, true],
+  "elapsed_seconds": 285.095,
+  "platform": "csharp"
+}

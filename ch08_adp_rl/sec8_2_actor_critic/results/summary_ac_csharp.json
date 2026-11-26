@@ -1,0 +1,22 @@
+{
+  "gamma": 0.9800,
+  "m_clone": 20000,
+  "clone_epochs": 100,
+  "ac_epochs": 40,
+  "n_ep": 16,
+  "len_ep": 200,
+  "teacher_steps": 32,
+  "teacher_reached": true,
+  "clone_own_agreement": 0.930850000000,
+  "clone_own_steps": 44,
+  "clone_own_reached": true,
+  "ac_steps": 43,
+  "ac_reached": true,
+  "ac_cost_first": 0.833590601679,
+  "ac_cost_last": 0.815420898912,
+  "z_sum_clone": -490.543314225631,
+  "workers": 1,
+  "elapsed_seconds": 58.877,
+  "platform": "csharp",
+  "environment": {"dotnet": "9.0.8", "platform": "Windows-10-10.0.19045-SP0"}
+}

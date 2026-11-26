@@ -1,0 +1,45 @@
+{
+ "section": "sec7_1_scenarios layer A (robust open-loop design)",
+ "platform": "python",
+ "solver": "scipy SLSQP ftol 1e-9 maxiter 300",
+ "M": 20,
+ "Ts": 0.1,
+ "K": 32,
+ "box": [
+  0.35,
+  0.5,
+  2.8,
+  3.2
+ ],
+ "J_individual_worst": 0.031571166678582056,
+ "J_individual_mean": 0.02491443694936498,
+ "nominal_design_ensemble": {
+  "J_worst": 0.03276093186293506,
+  "J_mean": 0.025299992694966737,
+  "T_peak": 1.1780692793681682,
+  "violations": 0
+ },
+ "robust_ensemble": {
+  "J_worst": 0.03157117507622627,
+  "J_mean": 0.026389802280669214,
+  "T_peak": 1.205815121841275,
+  "violations": 0
+ },
+ "robust_ceiling_slack": 0.14418487815872516,
+ "protocol": "two-start (zeros, +USAT), lower worst-case kept",
+ "mc512_nominal": {
+  "J_worst": 0.03320076498935887,
+  "J_mean": 0.02514459917478175,
+  "T_peak": 1.1790578972785433,
+  "violations": 0
+ },
+ "mc512_robust": {
+  "J_worst": 0.03189762388322785,
+  "J_mean": 0.026303825722771464,
+  "T_peak": 1.207141384615191,
+  "violations": 0
+ },
+ "J_robust": 0.025149298674161297,
+ "checksum_robust": "1.666635813668",
+ "wall_s": 658.8732992000005
+}

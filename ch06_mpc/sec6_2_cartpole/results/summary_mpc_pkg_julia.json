@@ -1,0 +1,8 @@
+{
+  "design": "ModelPredictiveControl.jl LinMPC, Taylor-2 ZOH Ts = 0.01, Hp = Hc = 20, Mwt = [1, 0.1, 10, 0.1], Lwt = 1, hard |u| <= 10, NO terminal weight",
+  "solver": "package LinMPC (OSQP eps 1e-9) + SteadyKalmanFilter",
+  "J_closed_loop": 10393.808458724880,
+  "max_abs_u": 10.000000000000,
+  "final_state": [5.153925e+01, 2.925062e+01, 2.254417e+01, 1.074755e+01],
+  "note": "no terminal weight in the package scheme; the closed loop diverges as in the own noterm horizon study; the own terminal-P design gives J = 3.850146278"
+}

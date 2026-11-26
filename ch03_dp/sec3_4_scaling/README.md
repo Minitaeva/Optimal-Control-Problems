@@ -1,0 +1,3 @@
+# Periodic Bellman sweep scaling
+
+Run `python Repository/ch03_dp/sec3_4_scaling/python/scaling.py` from the project root. The benchmark uses NumPy, 20 synchronous sweeps, three repetitions, and 1, 2, 4 or 8 threads. It compares the complete resulting arrays exactly across worker counts and records medians, checksums, grid sizes and the minimum storage for two double-precision value arrays. The stored timings include thread-pool setup and shutdown and were collected while other work was active. They are not cross-language benchmarks. Temporary arrays increase peak memory beyond the reported two-array storage.

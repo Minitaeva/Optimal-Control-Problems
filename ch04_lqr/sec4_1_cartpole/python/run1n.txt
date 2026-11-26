@@ -1,0 +1,8 @@
+V1_linearization_max=5.752e-12
+V2_riccati_residual=9.609e-11
+V3_spectral_radius=0.993254638932
+riccati_iters=1766
+K_sum=-37.466235027156 P_sum=190.123758764358 J_cost=3.850146278093
+x_final=[0.004268549495,-0.046474538277,0.006031201894,-0.003861930275]
+u_max=5.693833691 
+K_family_sum=-411.738937074994 K_family_residual_max=9.607e-10

@@ -1,0 +1,9 @@
+{
+ "host": "Intel Core Ultra 9 275HX @ 2.70 GHz, 8 P-cores + 16 E-cores (24 logical), 32 GiB DDR5-5600",
+ "os": "Windows 11 build 10.0.26300",
+ "python": "3.15.2 (NumPy 2.5.5, SciPy 1.18.1)",
+ "julia": "1.13.3",
+ "dotnet": ".NET SDK 10.0.403 (net10.0 retarget of the host-1 copies)",
+ "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU, 16 GiB, driver 621.24, CUDA 13.5, capability 12.0 (sm_120)",
+ "note": "second reference machine of the book; host-2 campaign (worker grid 1..24, suffix _h2); timing runs strictly sequential per platform on an idle machine on AC power; GPU runs (gpu_*.csv) executed after the CPU campaign on the same idle machine"
+}

@@ -1,0 +1,9 @@
+{
+  "seed": 20260704,
+  "G_true": 19.62,
+  "B_true": 0.35,
+  "sigma_theta": 0.005,
+  "sigma_dottheta": 0.02,
+  "rows": 81,
+  "meas_checksum": -13.757708740677431
+}

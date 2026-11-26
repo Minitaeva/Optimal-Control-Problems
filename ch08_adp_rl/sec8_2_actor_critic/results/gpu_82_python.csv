@@ -1,0 +1,2 @@
+stack,dtype,seconds_median,seconds_s1,seconds_s2,seconds_s3,allow_tf32
+PyTorch CUDA NVIDIA GeForce RTX 5080 Laptop GPU,fp32,0.4109,0.4186,0.4109,0.3778,False

@@ -1,0 +1,3 @@
+members,dtype,seconds_gpu_median,seconds_gpu_s1,seconds_gpu_s2,seconds_gpu_s3,seconds_cpu_serial,checksum,max_dT_star,max_dalpha
+256,fp64,0.073032,0.071147,0.073250,0.073032,0.140022,1.48951830340e+02,1.110e-16,3.348e-08
+16384,fp64,0.731266,0.728111,0.731266,0.731889,8.987959,9.53366633056e+03,nan,nan

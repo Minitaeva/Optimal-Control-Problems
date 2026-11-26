@@ -1,0 +1,9 @@
+{
+  "platform": "Windows-10-10.0.19045-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "python": "3.14.7",
+  "numpy": "2.5.3",
+  "julia": "julia version 1.13.3",
+  "dotnet": "9.0.304"
+}

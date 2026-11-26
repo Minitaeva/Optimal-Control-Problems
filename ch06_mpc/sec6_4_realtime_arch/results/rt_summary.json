@@ -1,0 +1,8 @@
+{
+  "cycles": 200, "Ts": 0.01,
+  "median_latency_s": 2.506000E-004,
+  "max_latency_s": 1.708100E-003,
+  "latency_overruns": 0, "deadline_overruns": 52, "skipped_cycles": 87,
+  "cycles_compared": 200, "control_mismatches": 0,
+  "controls_identical": true
+}

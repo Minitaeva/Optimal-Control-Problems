@@ -1,0 +1,7 @@
+{
+  "workload": "MLP 3-32-32-1, 20000x3, batch 1024, 20 epochs",
+  "own_julia_seconds": 7.394000,
+  "flux_seconds": 0.956000,
+  "note": "own path uses batch 512 and lr 3e-3 exactly as the python
+           train_own; the Flux path mirrors the torch path (batch 1024, lr 1e-3)"
+}

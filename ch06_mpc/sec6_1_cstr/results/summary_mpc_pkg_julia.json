@@ -1,0 +1,9 @@
+{
+  "design": "ModelPredictiveControl.jl NonLinMPC, RK4 4 substeps, Hp = Hc = 10, Mwt = [1, 1], Lwt = 0.05, hard umin/umax and yhat_max = 1.35",
+  "solver": "package NonLinMPC (Ipopt tol 1e-8) + UnscentedKalmanFilter",
+  "J_closed_loop": 0.024474421582,
+  "T_peak": 1.155455160400,
+  "max_abs_u": 0.400000009625,
+  "max_dc_vs_python": 3.023e-03,
+  "max_dT_vs_python": 6.976e-03
+}

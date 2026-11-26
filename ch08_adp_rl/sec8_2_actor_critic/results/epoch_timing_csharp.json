@@ -1,0 +1,5 @@
+{
+  "workload": "MLP 3-32-32-1, 20000x3, batch 1024, 20 epochs",
+  "own_csharp_seconds": 10.426937,
+  "own_csharp_b1024_seconds": 9.326783,
+  "note": "own path uses batch 512 and lr 3e-3 exactly as the python train_own; the b1024 entry mirrors the torch workload (batch 1024, lr 1e-3)"}

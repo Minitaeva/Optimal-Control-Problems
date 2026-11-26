@@ -1,0 +1,5 @@
+{
+  "workload": "MLP 3-32-32-1, 20000x3, batch 1024, 20 epochs",
+  "own_numpy_seconds": 0.44054809999943245,
+  "torch_seconds": 0.23332739999932528
+}

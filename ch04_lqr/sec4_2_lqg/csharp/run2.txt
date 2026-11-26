@@ -1,0 +1,23 @@
+V1_linearization_max=5.752e-12
+V2_riccati_residual=9.608e-11
+riccati_iters=1766
+dare_tol_reached=true
+K_sum=-37.466235027156 P_sum=190.123758764359
+rmse_x_sum_kf=0.251074213092
+rmse_phi_sum_kf=0.160557248270
+J_mean_kf=6.334594885259
+rmse_x_mean_kf=0.007846069159
+rmse_x_std_kf=0.001688660280
+rmse_phi_mean_kf=0.005017414008
+rmse_phi_std_kf=0.000601020697
+asym_max_kf=2.546e-17
+trace_min_kf=2.413e-04
+rmse_x_sum_ekf=0.251120159776
+rmse_phi_sum_ekf=0.160399068645
+J_mean_ekf=6.330343354911
+rmse_x_mean_ekf=0.007847504993
+rmse_x_std_ekf=0.001688905602
+rmse_phi_mean_ekf=0.005012470895
+rmse_phi_std_ekf=0.000597041230
+asym_max_ekf=2.381e-17
+trace_min_ekf=2.413e-04

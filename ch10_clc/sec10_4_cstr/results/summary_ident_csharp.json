@@ -1,0 +1,12 @@
+{
+  "n_data": 20000,
+  "n_train": 18000,
+  "epochs": 600,
+  "HID": 48,
+  "mae_nominal": 0.005493260171,
+  "mae_residual": 0.001177202666,
+  "coverage": 0.785700543966,
+  "zsum_own_pred": 19.762248997038,
+  "elapsed_seconds": 245.805,
+  "platform": "csharp"
+}

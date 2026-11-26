@@ -1,0 +1,12 @@
+{
+  "scenario": "julia", "N": 10, "Ts": 0.1, "Q": [1, 1], "R": 0.05,
+  "solver": "JuMP Ipopt tol 1e-08",
+  "iters_mean": 16.33, "iters_max": 28,
+  "iters_warm_first10": [27, 28, 20, 18, 17, 17, 17, 17, 16, 16],
+  "J_closed_loop": 0.023952745246,
+  "T_peak": 1.162344882042,
+  "active_T_steps": 0,
+  "active_u_steps": 0,
+  "all_solved": true,
+  "z_sum": 189.359168060739
+}

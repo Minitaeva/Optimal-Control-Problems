@@ -1,0 +1,2 @@
+N=30 J=0.006817720374 iters=0 ok=False viol=1.10E-008 iviol=0.00E+000 z_sum=64.047405134420 T_max=1.347255656117E+000 seconds=25.033
+res_final pinf=1.10E-008 dinf=2.29E-004 comp=1.00E-003

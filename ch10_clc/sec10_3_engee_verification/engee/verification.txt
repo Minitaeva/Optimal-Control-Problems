@@ -1,0 +1,24 @@
+Engee block-model verification, chapter 10 (18.11.2026)
+=======================================================
+robot_residual.engee (sec 10.3): truth plant (vortex A=1.0, odometry kappa=0.1)
+  + Engee-trained residual 6-32-32-3 (trained IN the Engee session by
+  export_residual_weights.jl, held-out coverage 0.857 asserted before export),
+  commands = the frozen closed-loop program (29 commands re-derived from
+  path_hybrid_closed_python.csv by the displacement rule |dh| > 0.5:
+  24 FWD + 3 TL + 2 TR):
+  path vs path_hybrid_closed_python.csv: max|dpx| = 4.463e-06,
+  max|dpy| = 5.464e-06, max|dh| = 9.86e-09 over all 30 snapshot nodes;
+  final node (18.7137, 12.1229, 1.7279) matches exactly.
+  Residual along the rollout: mean 0.024, max 0.103 cells (along-run
+  coverage 0.856 against held-out 0.857).
+  Tsit5, MaxStep 5e-3 s, RelTol 1e-9, AbsTol 1e-10, StopTime 15.5 s.
+  Control rerun from the GUI-saved file reproduces the run float-identically
+  (workspace arrays v_cmd_wa/w_cmd_wa restored after the session kernel
+  restart by restore_workspace_ch10.jl, 29 commands).
+
+speedup_101_engee (sec 10.1 kernel re-measured in the session, 18.11.2026):
+  Julia threads = 5; P=1: median 18.4173 s (samples 18.4173/17.7449/19.1888);
+  P=5: median 12.5033 s (samples 12.5878/12.5033/11.6956); speedup 1.4730.
+  Sorted-sum px checksum 17299632.524534340948 = the frozen number of all
+  three code platforms (bit-identical). Shipped as speedup_101_engee.csv and
+  parallel_data_{1,5}_engee.json beside the section code.

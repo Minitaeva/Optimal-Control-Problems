@@ -1,0 +1,17 @@
+{
+  "n_data": 20000,
+  "n_train": 18000,
+  "epochs": 600,
+  "hid": 48,
+  "B_kin": 0.2500,
+  "mae_nominal": 0.005493260171,
+  "mae_residual_flux": 0.001147461469,
+  "mae_residual_own": 0.001173247168,
+  "coverage_flux": 0.791114668965,
+  "coverage_own": 0.786420607811,
+  "flux_vs_own_max_abs": 1.023e-04,
+  "zsum_own_pred": 19.790310467310,
+  "elapsed_seconds": 182.657,
+  "platform": "julia",
+  "environment": {"julia": "1.13.3", "flux": "0.16.10", "platform": "Windows-10-10.0.19045-SP0"}
+}

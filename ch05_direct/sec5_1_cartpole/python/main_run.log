@@ -1,0 +1,2 @@
+V1_jacobian_max=2.038e-09
+trapezoid: J=24.904759412486 iters=434 ok=True viol=8.88e-16 iviol=0.00e+00 z_sum=37.378529402069 seconds=198.035

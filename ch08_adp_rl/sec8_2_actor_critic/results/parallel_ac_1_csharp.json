@@ -1,0 +1,8 @@
+{
+  "workers": 1,
+  "seconds": 267.109495,
+  "checksum": 29.139123527743,
+  "n_seeds": 16,
+  "clone_epochs_reduced": 15,
+  "ac_epochs_reduced": 5
+}

@@ -1,0 +1,43 @@
+Per-run metric max |delta| between platforms (limit 1e-8):
+  rmse_x_kf    python vs julia : 0.000e+00  PASS
+  rmse_phi_kf  python vs julia : 0.000e+00  PASS
+  J_kf         python vs julia : 0.000e+00  PASS
+  rmse_x_ekf   python vs julia : 5.800e-14  PASS
+  rmse_phi_ekf python vs julia : 1.100e-14  PASS
+  J_ekf        python vs julia : 2.100e-11  PASS
+  overall python vs julia: max 2.100e-11
+  rmse_x_kf    python vs csharp: 1.000e-15  PASS
+  rmse_phi_kf  python vs csharp: 0.000e+00  PASS
+  J_kf         python vs csharp: 0.000e+00  PASS
+  rmse_x_ekf   python vs csharp: 4.100e-14  PASS
+  rmse_phi_ekf python vs csharp: 8.000e-15  PASS
+  J_ekf        python vs csharp: 1.900e-11  PASS
+  overall python vs csharp: max 1.900e-11
+  rmse_x_kf    julia  vs csharp: 1.000e-15  PASS
+  rmse_phi_kf  julia  vs csharp: 0.000e+00  PASS
+  J_kf         julia  vs csharp: 0.000e+00  PASS
+  rmse_x_ekf   julia  vs csharp: 2.500e-14  PASS
+  rmse_phi_ekf julia  vs csharp: 1.100e-14  PASS
+  J_ekf        julia  vs csharp: 1.800e-11  PASS
+  overall julia vs csharp: max 1.800e-11
+
+Checksum relative differences (limit 1e-9):
+  rmse_x_sum_kf      python=0.251074213092 julia=0.251074213092 csharp=0.251074213092  rel 3.36e-13  PASS
+  rmse_phi_sum_kf    python=0.160557248270 julia=0.160557248270 csharp=0.160557248270  rel 1.94e-13  PASS
+  J_mean_kf          python=6.334594885259 julia=6.334594885259 csharp=6.334594885259  rel 4.32e-14  PASS
+  rmse_x_sum_ekf     python=0.251120159776 julia=0.251120159775 csharp=0.251120159776  rel 3.98e-12  PASS
+  rmse_phi_sum_ekf   python=0.160399068645 julia=0.160399068645 csharp=0.160399068645  rel 1.27e-13  PASS
+  J_mean_ekf         python=6.330343354909 julia=6.330343354909 csharp=6.330343354911  rel 3.64e-13  PASS
+  rmse_x_mean_kf     python=0.007846069159 julia=0.007846069159 csharp=0.007846069159  rel 1.63e-11  PASS
+  rmse_x_std_kf      python=0.001688660280 julia=0.001688660280 csharp=0.001688660280  rel 2.68e-10  PASS
+  rmse_phi_mean_kf   python=0.005017414008 julia=0.005017414008 csharp=0.005017414008  rel 8.70e-11  PASS
+  rmse_phi_std_kf    python=0.000601020697 julia=0.000601020697 csharp=0.000601020697  rel 6.59e-10  PASS
+  rmse_x_mean_ekf    python=0.007847504993 julia=0.007847504993 csharp=0.007847504993  rel 1.68e-12  PASS
+  rmse_x_std_ekf     python=0.001688905602 julia=0.001688905602 csharp=0.001688905602  rel 2.92e-10  PASS
+  rmse_phi_mean_ekf  python=0.005012470895 julia=0.005012470895 csharp=0.005012470895  rel 3.13e-11  PASS
+  rmse_phi_std_ekf   python=0.000597041230 julia=0.000597041230 csharp=0.000597041230  rel 5.10e-10  PASS
+
+KF  mean rmse_x=0.007846 rmse_phi=0.005017
+EKF mean rmse_x=0.007848 rmse_phi=0.005012
+
+VERIFY: PASS

@@ -1,0 +1,12 @@
+{
+  "design": "NO terminal weight, phi0 = 0.5 (unstable plant)",
+  "runs": [
+    {"N": 2, "Ts": 0.01, "J_over_5s": 706.636781, "max_abs_u": 0.026842, "active_bound_steps": 0, "stable": false},
+    {"N": 5, "Ts": 0.01, "J_over_5s": 736.799700, "max_abs_u": 0.173509, "active_bound_steps": 0, "stable": false},
+    {"N": 10, "Ts": 0.01, "J_over_5s": 868.359765, "max_abs_u": 0.736254, "active_bound_steps": 0, "stable": false},
+    {"N": 20, "Ts": 0.01, "J_over_5s": 2071.425413, "max_abs_u": 8.200647, "active_bound_steps": 0, "stable": false},
+    {"N": 40, "Ts": 0.01, "J_over_5s": 23986.901600, "max_abs_u": 10.000000, "active_bound_steps": 447, "stable": false},
+    {"N": 10, "Ts": 0.02, "J_over_5s": 1936.293801, "max_abs_u": 7.730599, "active_bound_steps": 0, "stable": false},
+    {"N": 20, "Ts": 0.02, "J_over_5s": 24181.288182, "max_abs_u": 10.000000, "active_bound_steps": 223, "stable": false}
+  ]
+}

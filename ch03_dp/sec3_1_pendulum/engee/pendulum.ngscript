@@ -1,0 +1,100 @@
+{
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "name": "Listing 3.1 — Pendulum: finite-horizon dynamic programming"
+      },
+      "source": [
+        "# Listing 3.1 — Pendulum: finite-horizon dynamic programming\n"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {},
+      "outputs": [],
+      "source": [
+        "# Finite-horizon semi-Lagrangian dynamic programming for a torque-limited pendulum.\n",
+        "# The angle is measured from the upright, which is unstable without feedback.\n",
+        "using Printf\n",
+        "using Base.Threads\n",
+        "const NTH=101\n",
+        "const NW=81\n",
+        "const DT=0.05\n",
+        "const STEPS=200\n",
+        "const WMAX=8.0\n",
+        "const FAILURE=100.0\n",
+        "const CONTROLS=(-3.0,0.0,3.0)\n",
+        "wraptheta(t)=mod(t+pi,2pi)-pi\n",
+        "function solve()\n",
+        "    th=[-pi+(i-1)*2pi/NTH for i in 1:NTH]\n",
+        "    w=range(-WMAX,WMAX,length=NW)\n",
+        "    goal=[abs(th[i])<=0.15 && abs(w[j])<=0.5 for i in 1:NTH,j in 1:NW]\n",
+        "    old=fill(FAILURE,NTH,NW); old[goal].=0\n",
+        "    new=similar(old); policies=zeros(Int8,STEPS,NTH,NW)\n",
+        "    for k in STEPS:-1:1\n",
+        "        @threads for i in 1:NTH\n",
+        "            for j in 1:NW\n",
+        "                if goal[i,j]; new[i,j]=0; continue; end\n",
+        "                x=(wraptheta(th[i]+DT*w[j])+pi)*NTH/(2pi)\n",
+        "                i0=mod(floor(Int,x),NTH)+1; i1=mod(i0,NTH)+1; fx=x-floor(x)\n",
+        "                best=Inf; choice=0\n",
+        "                for (a,u) in enumerate(CONTROLS)\n",
+        "                    wn=w[j]+DT*(u-0.1*w[j]+4.905*sin(th[i]))/0.25\n",
+        "                    val=FAILURE\n",
+        "                    if abs(wn)<=WMAX\n",
+        "                        y=clamp((wn+WMAX)*(NW-1)/(2WMAX),0,NW-1)\n",
+        "                        j0=min(floor(Int,y),NW-2); fy=y-j0; j0+=1\n",
+        "                        val=DT+(1-fx)*(1-fy)*old[i0,j0]+fx*(1-fy)*old[i1,j0]+(1-fx)*fy*old[i0,j0+1]+fx*fy*old[i1,j0+1]\n",
+        "                    end\n",
+        "                    if val<best-1e-12; best=val; choice=a-1; end\n",
+        "                end\n",
+        "                new[i,j]=best; policies[k,i,j]=choice\n",
+        "            end\n",
+        "        end\n",
+        "        old,new=new,old\n",
+        "    end\n",
+        "    old,policies\n",
+        "end\n",
+        "function rhs(x,u)\n",
+        "    (x[2],(u-0.1*x[2]+4.905*sin(x[1]))/0.25)\n",
+        "end\n",
+        "function rollout(policy)\n",
+        "    th=-pi; w=0.0; dt=0.005; k=0\n",
+        "    while k<STEPS && !(abs(wraptheta(th))<=0.15 && abs(w)<=0.5)\n",
+        "        i=mod(floor(Int,(wraptheta(th)+pi)*NTH/(2pi)+0.5),NTH)+1\n",
+        "        j=clamp(floor(Int,(w+WMAX)*(NW-1)/(2WMAX)+0.5),0,NW-1)+1\n",
+        "        u=CONTROLS[policy[k+1,i,j]+1]\n",
+        "        for _ in 1:10\n",
+        "            a=rhs((th,w),u); b=rhs((th+dt*a[1]/2,w+dt*a[2]/2),u)\n",
+        "            c=rhs((th+dt*b[1]/2,w+dt*b[2]/2),u); d=rhs((th+dt*c[1],w+dt*c[2]),u)\n",
+        "            th=wraptheta(th+dt*(a[1]+2b[1]+2c[1]+d[1])/6)\n",
+        "            w+=dt*(a[2]+2b[2]+2c[2]+d[2])/6\n",
+        "        end\n",
+        "        k+=1\n",
+        "        abs(w)>WMAX && break\n",
+        "    end\n",
+        "    (k*DT,th,w,abs(wraptheta(th))<=0.15 && abs(w)<=0.5)\n",
+        "end\n",
+        "function run()\n",
+        "    solve() # Compile and warm the implementation before measuring it.\n",
+        "    t=@elapsed value,policy=solve()\n",
+        "    @printf(\"value_sum=%.12f policy_sum=%d start_value=%.12f seconds=%.6f threads=%d\\n\",\n",
+        "        sum(value),sum(policy[1,:,:]),value[1,(NW+1)÷2],t,nthreads())\n",
+        "    @printf(\"rollout time=%.6f theta=%.12f omega=%.12f reached=%s\\n\",rollout(policy)...)\n",
+        "end\n",
+        "run()\n"
+      ]
+    }
+  ],
+  "metadata": {
+    "kernelspec": {
+      "display_name": "Julia",
+      "language": "julia",
+      "name": "julia-1.12"
+    }
+  },
+  "nbformat": 4,
+  "nbformat_minor": 5
+}

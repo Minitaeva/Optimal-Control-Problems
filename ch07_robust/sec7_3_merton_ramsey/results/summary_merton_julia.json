@@ -1,0 +1,10 @@
+{
+  "section": "sec7_3_merton_ramsey (Merton)",
+  "platform": "julia",
+  "layerA": {"alpha_star": 0.960000, "c_over_w": 0.0500, "V_analytic_w1": -60.394645},
+  "layerB_vi": {"g_at_sbar": -60.020315, "feynman_kac": -60.377939, "feynman_kac_ci": 0.000016, "vi_iters": 60000, "dt": 0.01, "n_grid": 201},
+  "layerB_nm": {"deg": 1, "iters": 192, "objective": -34.674270, "alpha_max_err": 0.332180, "cw_max_err": 0.062440, "theta_file": "theta_star.csv"},
+  "wealth_percentiles": {"analytic": [0.166124, 0.465864, 0.960884, 1.974322, 6.167412], "parameterized": [0.047509, 0.135144, 0.277492, 0.578202, 1.845167], "allbond": [0.548787, 0.548787, 0.548787, 0.548787, 0.548787]},
+  "z_sum": "-5154.196555976178",
+  "wall_s": 708.7
+}

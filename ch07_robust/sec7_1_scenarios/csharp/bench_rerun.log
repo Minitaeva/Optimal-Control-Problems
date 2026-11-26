@@ -1,0 +1,27 @@
+  Определение проектов для восстановления...
+  Все проекты обновлены для восстановления.
+  CstrScen -> C:\Бэкап\Документы\ИУ6\Artur\Optimal Control Problems\Repository\ch07_robust\sec7_1_scenarios\csharp\bin\Release\net9.0\CstrScen.dll
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:10.15
+
+Доступны обновления рабочей нагрузки. Для получения дополнительных сведений запустите `dotnet workload list`.
+=== bench rerun sec7_1 csharp (2026-11-23T16:19:18+03:00) ===
+dotnet --version: 9.0.304
+config: Release (bin/Release/net9.0)
+host: Intel Pentium 6405U @ 2.40 GHz
+  workers=1: median 11.61 s checksum 1.0559494266
+  workers=2: median 10.03 s checksum 1.0559494266
+  workers=4: median 9.13 s checksum 1.0559494266
+  workers=8: median 8.81 s checksum 1.0559494266
+note: raw bench CSV rows used ru-RU decimal commas (median_s field only); this file stores them with decimal points; see bench_rerun.log
+
+=== debug-vs-release control run (2026-11-23T16:22:36+03:00) ===
+config: Debug (bin/Debug/net9.0, DLL 2026-11-12 == current Program.cs)
+  workers=1: median 13.82 s checksum 1.0559494266
+  workers=2: median 9.81 s checksum 1.0559494266
+  workers=4: median 9.31 s checksum 1.0559494266
+  workers=8: median 10.53 s checksum 1.0559494266

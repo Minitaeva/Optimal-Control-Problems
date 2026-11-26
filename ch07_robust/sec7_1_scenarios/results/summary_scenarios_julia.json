@@ -1,0 +1,12 @@
+{
+  "section": "sec7_1_scenarios layer A (robust open-loop design)",
+  "platform": "julia",
+  "solver": "JuMP + Ipopt tol 1e-9 maxiter 300",
+  "M": 20, "Ts": 0.1, "K": 32,
+  "J_worst": 0.025546884480, "J_mean": 0.020282021288, "T_peak": 1.205803490393, "violations": 0,
+  "mc512": {"J_worst": 0.025886750309, "T_peak": 1.207129943530, "violations": 0},
+  "J_robust": 0.018958981859,
+  "checksum_robust": "1.667246945197",
+  "z_sum": "1.667246945197",
+  "wall_s": 231.2
+}

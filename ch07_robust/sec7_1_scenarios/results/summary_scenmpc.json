@@ -1,0 +1,60 @@
+{
+ "section": "sec7_1_scenarios layer B (scenario MPC)",
+ "platform": "python",
+ "N": 10,
+ "Ts": 0.1,
+ "K_s": 8,
+ "solver": "scipy SLSQP ftol 1e-9 maxiter 100, two-start",
+ "loops": {
+  "nominal": {
+   "nominal": {
+    "J": 0.02395277359420987,
+    "T_peak": 1.1623394912576888,
+    "violations": 0,
+    "iters_mean": 25.27,
+    "solve_total_s": 116.44229030000861
+   },
+   "scenario": {
+    "J": 0.02414639467262343,
+    "T_peak": 1.171207965169935,
+    "violations": 0,
+    "iters_mean": 23.49,
+    "solve_total_s": 1025.542150600013
+   }
+  },
+  "hot": {
+   "nominal": {
+    "J": 0.029326319125686177,
+    "T_peak": 1.1659300581618603,
+    "violations": 0,
+    "iters_mean": 27.01,
+    "solve_total_s": 184.63907449998078
+   },
+   "scenario": {
+    "J": 0.02819007850339211,
+    "T_peak": 1.1749694025925381,
+    "violations": 0,
+    "iters_mean": 26.95,
+    "solve_total_s": 1465.8594493000128
+   }
+  },
+  "cold": {
+   "nominal": {
+    "J": 0.046172497722941803,
+    "T_peak": 1.1583419898821385,
+    "violations": 0,
+    "iters_mean": 27.76,
+    "solve_total_s": 191.35711439992883
+   },
+   "scenario": {
+    "J": 0.04440437339463278,
+    "T_peak": 1.1672746434160568,
+    "violations": 0,
+    "iters_mean": 30.2,
+    "solve_total_s": 1829.8713541999896
+   }
+  }
+ },
+ "wall_s": 4814.172443499992,
+ "z_sum": "2.106245039432"
+}

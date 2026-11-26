@@ -1,0 +1,5 @@
+{
+  "cycles": 500, "Ts": 0.01,
+  "median_cycle_s": 1.486000e-04, "p95_cycle_s": 3.358000e-04, "max_cycle_s": 5.892630e-02,
+  "overruns": 2, "overrun_rate": 0.0040
+}
