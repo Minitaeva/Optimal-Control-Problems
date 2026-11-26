@@ -1,8 +1,8 @@
-# Repository — Source code for the book «Optimal Control Problems»
+# Source code for the book «Optimal Control Problems: Theory, Computation, and Applications in Dynamic Systems. Modern Approaches, Parallel Computing, and Example Models in C#, Python, Julia, and Engee»
 
 [Русская версия](README.ru.md)
 
-[![DOI 10.5281/zenodo.24556495](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24556495-007ec6?style=flat-square)](https://doi.org/10.5281/zenodo.24556495)
+[![Zenodo archive DOI for all versions](https://img.shields.io/badge/DOI%20archive-10.5281%2Fzenodo.24556494-007ec6?style=flat-square)](https://doi.org/10.5281/zenodo.24556494)
 [![Latest release](https://img.shields.io/github/v/release/Minitaeva/Optimal-Control-Problems?style=flat-square&color=6f42c1)](https://github.com/Minitaeva/Optimal-Control-Problems/releases/latest)
 [![MIT License](https://img.shields.io/github/license/Minitaeva/Optimal-Control-Problems?style=flat-square&color=22863a)](LICENSE)
 
