@@ -2,7 +2,7 @@
 
 [Русская версия](README.ru.md)
 
-[![Zenodo archive DOI for all versions](https://img.shields.io/badge/DOI%20archive-10.5281%2Fzenodo.24556494-007ec6?style=flat-square)](https://doi.org/10.5281/zenodo.24556494)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24556494-007ec6?style=flat-square)](https://doi.org/10.5281/zenodo.24556494)
 [![Latest release](https://img.shields.io/github/v/release/Minitaeva/Optimal-Control-Problems?style=flat-square&color=6f42c1)](https://github.com/Minitaeva/Optimal-Control-Problems/releases/latest)
 [![MIT License](https://img.shields.io/github/license/Minitaeva/Optimal-Control-Problems?style=flat-square&color=22863a)](LICENSE)
 
